@@ -20,16 +20,21 @@ describe('World dataset switching', () => {
       countries: { count: number };
     };
     expect(internal.game).toBe('ets2');
-    expect(internal.cities.count).toBe(380);
-    expect(internal.radar.count).toBe(415);
+    expect(internal.cities.count).toBe(395);
+    expect(internal.radar.count).toBe(439);
     const names = world as unknown as {
       cityName(city: { token?: string; name: string }): string;
       regionName(name: string): string;
     };
-    expect(names.cityName({ token: 'munchen', name: 'München' })).toBe('慕尼黑');
-    expect(names.cityName({ token: 'rock_springs', name: 'Rock Springs' })).toBe('石泉城');
-    expect(names.regionName('Deutschland')).toBe('德国');
-    expect(names.regionName('California')).toBe('加利福尼亚州');
+    expect(names.cityName({ token: 'munchen', name: 'München' })).toBe('慕尼黑（München）');
+    expect(names.cityName({ token: 'rock_springs', name: 'Rock Springs' })).toBe('石泉城（Rock Springs）');
+    expect(names.regionName('Deutschland')).toBe('德国（Germany）');
+    expect(names.regionName('California')).toBe('加利福尼亚州（California）');
+    expect(names.regionName('Iceland')).toBe('冰岛（Iceland）');
+    const landmarks = (world as unknown as {
+      landmarks: Array<{ name: string }>;
+    }).landmarks;
+    expect(landmarks.some((point) => point.name === '纽伦堡国家剧院（Nuremberg Opera House）')).toBe(true);
     internal.applyGame(2);
     expect(internal.game).toBe('ats');
     expect(internal.cities.count).toBe(270);
@@ -39,6 +44,6 @@ describe('World dataset switching', () => {
     expect(world.envPromptVars()?.['game.short']).toBe('ATS');
     internal.applyGame(1);
     expect(internal.game).toBe('ets2');
-    expect(internal.cities.count).toBe(380);
+    expect(internal.cities.count).toBe(395);
   });
 });

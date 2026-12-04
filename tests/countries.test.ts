@@ -94,4 +94,34 @@ describe('country border crossings', () => {
     t.truck.world.x = 2000;
     expect(b.detect(t)).toBeNull();
   });
+
+  it('detects entering an island country region without a land border', () => {
+    const path = join(mkdtempSync(join(tmpdir(), 'ets2-region-')), 'borders.json');
+    writeFileSync(path, JSON.stringify({
+      version: 1,
+      borders: [],
+      regions: [{ name: 'Iceland', minX: -82000, maxX: -47000, minZ: -118000, maxZ: -87000 }],
+    }));
+    const b = new CountryBook(path, 80);
+    const t = makeTelemetry();
+    t.truck.world.x = -73000;
+    t.truck.world.z = -99000;
+    expect(b.detect(t)?.country).toBe('Iceland');
+    expect(b.detect(t)).toBeNull();
+
+    t.truck.world.x = 0;
+    t.truck.world.z = 0;
+    expect(b.detect(t)).toBeNull();
+    t.truck.world.x = -73000;
+    t.truck.world.z = -99000;
+    expect(b.detect(t)?.country).toBe('Iceland');
+  });
+
+  it('detects the packaged Iceland region', () => {
+    const b = new CountryBook();
+    const t = makeTelemetry();
+    t.truck.world.x = -73000;
+    t.truck.world.z = -99000;
+    expect(b.detect(t)?.country).toBe('Iceland');
+  });
 });

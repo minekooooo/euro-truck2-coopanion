@@ -82,6 +82,7 @@ export class RadarBook {
   private armed = new Map<string, boolean>();
   private lastFire = new Map<string, number>();
   private lastAny = 0;
+  private radarZoneHolds: Array<{ type: string; x: number; z: number; until: number }> = [];
   lastHit: RadarHit | null = null;
 
   constructor(
@@ -231,9 +232,22 @@ export class RadarBook {
     const cooldownMs = Math.max(15, this.config.radarCooldownS) * 1000;
     const intervalMs = Math.max(2, this.config.radarWarnIntervalS) * 1000;
     if (now - this.lastAny < intervalMs) return null;
+    // Toll booths are stored as several points (both directions / lanes) within
+    // a few hundred metres; warn once per zone, not once per point.
+    this.radarZoneHolds = this.radarZoneHolds.filter((hold) => hold.until > now);
 
     const candidates: Array<{ point: RadarPoint; distance: number }> = [];
     for (const point of this.points) {
+      if (
+        this.radarZoneHolds.some(
+          (hold) =>
+            hold.type === point.type &&
+            dist(hold.x, hold.z, point.x, point.z) < 1200,
+        )
+      ) {
+        this.armed.set(point.id, true);
+        continue;
+      }
       const radius = point.radiusM || this.config.radarRadiusM;
       const distance = dist(x, z, point.x, point.z);
       if (distance >= radius * 1.6) {
@@ -252,6 +266,7 @@ export class RadarBook {
     this.armed.set(point.id, false);
     this.lastFire.set(point.id, now);
     this.lastAny = now;
+    this.radarZoneHolds.push({ type: point.type, x: point.x, z: point.z, until: now + 10 * 60_000 });
 
     const type = TYPE_INFO[point.type];
     const d = Math.max(10, Math.round(distance / 10) * 10);

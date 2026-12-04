@@ -65,6 +65,49 @@
       }
     },
     {
+      "name": "ets2_ahead",
+      "description": "List facilities ahead on the current local route: fuel stations, parking/rest areas, service stations and toll booths, with distance ahead in kilometres and which side of the road they are on.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "types": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "fuel",
+                "parking",
+                "service",
+                "toll"
+              ]
+            },
+            "description": "Facility types to include; default all four."
+          },
+          "maxKm": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 1000,
+            "description": "Maximum distance ahead in kilometres; default 50."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20,
+            "description": "Maximum items to return; default 20."
+          }
+        }
+      },
+      "tags": [
+        "read",
+        "snapshot"
+      ],
+      "summary": {
+        "zh": "查询当前路线前方的加油站、停车/休息区、维修站和收费站。",
+        "en": "Lists fuel, parking/rest, service and toll facilities ahead on the current route."
+      }
+    },
+    {
       "name": "ets2_record_radar",
       "description": "Record the truck’s current world position as a radar/POI point. Use when the driver passes a speed camera, toll, weigh station or similar place so it can warn next time.",
       "parameters": {
@@ -109,7 +152,7 @@
     },
     {
       "name": "ets2_install_telemetry",
-      "description": "Download the latest RenCloud scs-sdk-plugin release and install/repair scs-telemetry.dll in the ETS2 / ATS game folder. Use only after the driver chooses the game root.",
+      "description": "Install or repair the bundled merged telemetry plugin (scs_direct_telemetry.dll: truck, job, bus_job and world placement) in the ETS2 / ATS game folder. Use only after the driver chooses the game root.",
       "parameters": {
         "type": "object",
         "additionalProperties": false,
@@ -181,6 +224,19 @@
         "zh": "把卡车当前位置记录成城市范围。",
         "en": "Records the truck’s current position as a city geofence."
       }
+    },
+    {
+      "name": "ets2_coach_route",
+      "description": "Return the active coach (bus_job) route: every stage, planned departure/arrival times, boarding/alighting passengers and satisfaction.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      },
+      "tags": [
+        "read",
+        "snapshot"
+      ]
     }
   ],
   "events": [
@@ -269,10 +325,52 @@
       }
     },
     {
-      "type": "ets2.city-arrival",
+      "type": "ets2.coach-started",
       "description": {
-        "zh": "接近任务目的地。",
-        "en": "The truck is approaching the destination city."
+        "zh": "客运任务开始。",
+        "en": "A coach job started."
+      }
+    },
+    {
+      "type": "ets2.coach-route",
+      "description": {
+        "zh": "客运线路简报。",
+        "en": "Coach route brief."
+      }
+    },
+    {
+      "type": "ets2.coach-departed",
+      "description": {
+        "zh": "客运分段发车。",
+        "en": "A coach stage departed."
+      }
+    },
+    {
+      "type": "ets2.coach-arrived",
+      "description": {
+        "zh": "客运分段到站。",
+        "en": "A coach stage arrived."
+      }
+    },
+    {
+      "type": "ets2.coach-satisfaction",
+      "description": {
+        "zh": "乘客满意度降到 0。",
+        "en": "Coach passenger satisfaction reached zero."
+      }
+    },
+    {
+      "type": "ets2.coach-finished",
+      "description": {
+        "zh": "客运任务完成。",
+        "en": "Coach job finished."
+      }
+    },
+    {
+      "type": "ets2.coach-cancelled",
+      "description": {
+        "zh": "客运任务取消。",
+        "en": "Coach job cancelled."
       }
     },
     {
@@ -311,10 +409,52 @@
       }
     },
     {
+      "type": "ets2.route-brief",
+      "description": {
+        "zh": "货物装载后的沿途路线简报。",
+        "en": "A post-loading route brief with cities, landmarks, fuel and tolls."
+      }
+    },
+    {
       "type": "ets2.vehicle-welcome",
       "description": {
         "zh": "进入游戏后启动引擎。",
         "en": "The engine was started for this game session."
+      }
+    },
+    {
+      "type": "ets2.nav-offroute",
+      "description": {
+        "zh": "车辆偏离本地路线。",
+        "en": "The truck deviated from the local route."
+      }
+    },
+    {
+      "type": "ets2.fuel-alert",
+      "description": {
+        "zh": "低油量，附前方加油站距离。",
+        "en": "Low fuel with the next fuel station distance."
+      }
+    },
+    {
+      "type": "ets2.rest-alert",
+      "description": {
+        "zh": "休息时间不足，附前方停车/休息区距离。",
+        "en": "Rest time is low, with the next parking/rest area distance."
+      }
+    },
+    {
+      "type": "ets2.damage-alert",
+      "description": {
+        "zh": "车辆受损超过阈值，附前方维修站距离。",
+        "en": "Truck damage is high, with the next repair station distance."
+      }
+    },
+    {
+      "type": "ets2.landmark",
+      "description": {
+        "zh": "车辆接近景点或观景点。",
+        "en": "The truck is near a landmark or viewpoint."
       }
     }
   ]

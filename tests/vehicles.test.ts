@@ -17,4 +17,11 @@ describe('vehicle welcome names', () => {
     expect(vehicleIdentity('Scania', 'R 2009', 'abc')).toBe('abc');
     expect(vehicleIdentity('Scania', 'R 2009', '')).toBe('scania|r 2009');
   });
+
+  it('separates two trucks of the same model by plate', () => {
+    expect(vehicleIdentity('Scania', 'S', 'vehicle.scania.s_2016', 'AB-123')).toBe('vehicle.scania.s_2016|AB-123');
+    expect(vehicleIdentity('Scania', 'S', 'vehicle.scania.s_2016', 'CD-456')).not.toBe(
+      vehicleIdentity('Scania', 'S', 'vehicle.scania.s_2016', 'AB-123'),
+    );
+  });
 });

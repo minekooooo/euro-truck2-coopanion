@@ -2,7 +2,7 @@
 
 《欧洲卡车模拟 2》和《美国卡车模拟》的 **Coopanion / Cortico World 副驾**。它读取 SCS 官方遥测共享内存，按遥测里的 `game` 字段自动切换 ETS2 / ATS 数据，把车况和游戏事件交给桌宠 **Coo**。
 
-当前版本：**1.1.0**
+当前版本：**1.3.6**
 
 - npm：https://www.npmjs.com/package/cortico-world-ets2-dafeiyu
 - 源码：https://github.com/minekooooo/euro-truck2-coopanion
@@ -34,6 +34,19 @@
 - **导航阶段一**：有任务时用游戏导航的剩余距离/时间播报起点、200/100/50/10 公里节点、每 200 公里进度、ETA 和到达；进度播报当前油量、剩余里程和一句简短夸奖；节点距离按当前车速、游戏 `local.scale` 和 `navSpeechDelayS`（现实秒）做播报延迟修正；接单但还没挂车、导航距离为 0 时不会误报 0 公里；不做转弯播报，本地路线和偏航重算见「地图与路网面板」。
 - **车辆启动欢迎**：每次进入游戏后，每辆卡车第一次启动引擎时，由 Coo 结合车型、能识别到的当前位置和游戏时间自己开场；识别不到位置就省略位置。
 
+## 客车 DLC（新遥测）
+
+客车任务不再走旧的 `job` 频道，而是 `scs_direct_telemetry.dll` 的 `bus_job` 配置：
+
+- 车况、货运任务、罚款/收费站/渡轮/火车/送达事件：新插件 JSON + `scs_sdk_dump.log`
+- 客车线路：`D://html//Overlay//scs_sdk_dump.log` 里的完整分段（起点、每一站、终点、计划到发、上下客人数）
+- 合并版插件同时注册 `truck.world.placement`，世界坐标由它自己发布；`scs-telemetry.dll` 已不再需要（本机已移出 plugins，备份在 `tools/CoachBridge/vendor`）
+- 客车播报：接单、线路简报、分段发车/到站、200/75/10 公里下一站、满意度归零、结束/取消
+- 货运和客车的剩余距离统一为 **200/75/10**，使用同一套播报延迟补偿
+- 不再提供“话痨版/省略版”开关
+
+如果新插件缺失，会自动回退旧遥测，客车播报静默，其他功能不受影响。
+
 ## 双游戏数据
 
 插件按遥测 `game` 自动切换，坐标库不会混用：
@@ -60,8 +73,10 @@
 ## 运行要求
 
 - Windows 10/11 x64（SCS 遥测 DLL + 共享内存）
-- 《欧洲卡车模拟 2》或《美国卡车模拟》，且 `scs-telemetry.dll` 位于：
+- 《欧洲卡车模拟 2》或《美国卡车模拟》，且合并版 `scs_direct_telemetry.dll` 位于：
   `...\bin\win_x64\plugins\`
+- 需要存在 `D://html//Overlay` 目录（插件把 bus_job 完整分段和 gameplay 事件写在这里）
+- 不再需要 `scs-telemetry.dll`；合并插件已包含车况、货运、客车和世界坐标
 - Coopanion / Cortico，World API 6（当前 0.2.x）
 - Node 22+（Cortico 安装扩展时使用自带运行时）
 
@@ -90,7 +105,7 @@ World 默认是关闭的，需要手动启用。
 
 ## 遥测安装
 
-如果游戏目录里还没有 `scs-telemetry.dll`，不用手动去 GitHub 下载：
+如果游戏目录里还没有合并版遥测插件，不用手动下载：
 
 1. 打开 Coopanion 的 World 页 →「欧卡/美卡桌宠副驾」→「遥测安装」面板
 2. 点「浏览…」，选择游戏根目录（包含 `bin\win_x64\eurotrucks2.exe` 或 `amtrucks.exe` 的目录，
@@ -101,10 +116,10 @@ World 默认是关闭的，需要手动启用。
 
 安装器会：
 
-- 从 [RenCloud/scs-sdk-plugin](https://github.com/RenCloud/scs-sdk-plugin) 的 Releases 取最新 release
-- 解压出 `Win64/scs-telemetry.dll`
-- 写入 `<游戏根目录>\bin\win_x64\plugins\scs-telemetry.dll`
-- 如果已有旧 DLL，先备份成 `scs-telemetry.dll.bak-时间`
+- 从扩展自带的 `assets/plugins/scs_direct_telemetry.dll` 复制合并版插件
+- 写入 `<游戏根目录>\bin\win_x64\plugins\scs_direct_telemetry.dll`
+- 如果已有同名 DLL，先备份成 `.bak-时间`
+- 如果还存在旧的 `scs-telemetry.dll`，改名成 `.legacy-时间`，避免游戏同时加载两个遥测插件
 
 游戏根目录和「启动时自动安装」都只放在这个「遥测安装」面板里，不会在配置页重复出现。  
 Coo 也可以调用工具 `ets2_install_telemetry` 完成同样的安装。
@@ -165,9 +180,9 @@ ETS2 遥测没有“当前城市”字段，所以插件用城市坐标 + 世界
 
 Coopanion 的 World 页里有「地图与路网」面板：
 
-- 选择 ETS2 / ATS 数据
-- 下载/删除当前游戏的地图视觉数据（PMTiles）
-- 下载/删除当前游戏的路网数据（graph/geometry）
+- 查看 ETS2 / ATS 的数据状态（下载和删除不再区分游戏）
+- 「下载地图服务」一次补齐欧卡 + 美卡的地图视觉数据（PMTiles）和路网数据（graph/geometry），已有的部分自动跳过
+- 「全部删除」一次清空欧卡 + 美卡的全部地图数据
 - 开关地图入口、视觉数据、路网、本地导航服务
 - 游戏退出 30 秒后自动关闭地图服务
 - 手动启动/停止地图服务
@@ -188,6 +203,25 @@ Coopanion 的 World 页里有「地图与路网」面板：
 
 地图视觉数据约 10–13 MB/游戏；路网数据约 70–77 MB/游戏。  
 地图数据不随 npm 包发布，按游戏按需下载。
+
+### 双游戏同图
+
+地图页默认把欧卡（欧洲）和美卡（北美）画在同一张世界地图上：
+
+- 顶部状态按遥测 `game` 自动识别当前游戏，切换游戏时地图会跟随，不需要手动选择或刷新。
+- 「自动定位」默认开启，检测到游戏后定位到车辆；「只显示当前游戏」默认关闭，两张地图都显示。
+- 国家/州边界只保留两套游戏实际涉及的国家和地区，并按欧洲、北美区域裁剪；其他国家和地区不显示。
+- 「世界视图」按钮回到两图总览；`?game=ets2` / `?game=ats` 仍可作为初始聚焦。
+- 国家边界使用游戏地图自带的 `countries` 线层，不再绘制会偏移的真实地理国家底色；欧洲国境线贴合底图。
+- 城市名称直接标在城市边界上；城市边界在低缩放也保留淡轮廓，不会完全消失。
+- 城市边界编辑改为直接在地图上点选边界：点「编辑边界」后点地图上的城市边界，拖动白点或增删顶点，保存覆盖；「恢复默认」删除自定义覆盖，不再从空白重新画边界。
+
+### 内置与自定义城市边界
+
+- 内置边界随包发布：`assets/city-boundaries.json`（欧卡）和 `assets/city-boundaries_ats.json`（美卡），安装后插件城市识别和地图页直接使用，开箱即用。
+- 当前内置数据包含 Berlin、Magdeburg、Paris、Hamar、Tornio 的欧卡边界。
+- 用户在地图页保存的边界写到 `<Coopanion 数据目录>/<game>-city-boundaries.geojson`，优先覆盖内置边界；「恢复默认」删除用户覆盖，回到内置边界；没有内置时回到 CityArea。
+- 上传市场时内置边界随 `assets` 一起打包，其他用户安装新版本即可直接使用；用户自己保存的覆盖数据不会自动上传。
 
 ## 配置
 
@@ -244,6 +278,8 @@ damageAlertRatio
 - `toll_start` / `toll_onetime` → 收费站（297）
 - `weigh` → 称重点（48）
 
+另外补了 **23 个只有 prefab、没有 toll Trigger 的收费站**（波兰 A1/A2/A4 14 个，奥地利 5 个，法国 2 个，塞尔维亚 1 个，希腊 1 个），现在收费站共 **320 个**，雷达点共 **438 个**。
+
 这些坐标**不是**从 `RADAR-DETECTOR` 声音 mod 里读的；那个 mod 只播放自己的音效，不暴露坐标。部分国家/DLC 没有 `offence` 触发器，所以摄像头覆盖不完整；可以用 `ets2_record_radar` 或罚款后的手动记录补充。
 
 用户点位保存在：
@@ -277,11 +313,13 @@ npm pack --dry-run
 
 ### 遥测 DLL
 
-SCS 遥测插件由 **RenCloud/scs-sdk-plugin** 提供，安装器会从 Releases 下载并安装 `Win64/scs-telemetry.dll`：
+遥测 DLL 为本项目基于 **SCS SDK 1.16** 自建的 `scs_direct_telemetry.dll`，随扩展打包在 `assets/plugins/`，安装器只负责复制：
 
-- 项目：https://github.com/RenCloud/scs-sdk-plugin
+- 车况、货运任务、罚款/收费站/渡轮/火车/送达事件
+- 客车 `bus_job`（含完整分段，写入 `D://html//Overlay//scs_sdk_dump.log`）
+- 世界坐标 `truck.world.placement`（进城、电子狗、本地路线）
 
-DLL 不随本插件打包，安装器只负责下载和写入游戏目录。
+早期版本使用过 RenCloud/scs-sdk-plugin 的 `scs-telemetry.dll`，现已合并，不再需要。
 
 ### 地图与路线
 
@@ -304,6 +342,14 @@ Euro Truck Simulator 2 和 American Truck Simulator 的商标与游戏内容归 
 
 ## 许可证
 
-MIT。
+**GNU General Public License v3.0 or later（GPL-3.0-or-later）**
+
+Copyright (C) 2026 dsh
+
+本程序是自由软件：你可以按照自由软件基金会发布的 GNU 通用公共许可证条款（第 3 版，或你选择的其他更新版本）重新分发和/或修改它。
+
+本程序按「原样」分发，不附带任何担保，甚至不包含适销性或特定用途适用性的默示担保。完整条款见 [LICENSE](./LICENSE)。
+
+**1.3.5 及更早版本以 MIT 许可发布**，已经获得的授权不受本次变更影响，仍可按 MIT 使用和分发。
 
 本项目和 SCS Software、Euro Truck Simulator 2、Pal AI Lab / Coopanion 没有隶属关系。

@@ -289,4 +289,212 @@ const citiesPanel = {
   },
 };
 
-export default { panels: { install: installPanel, cities: citiesPanel } };
+
+const mapPanel = {
+  mount(ctx) {
+    const t = zh(ctx.language);
+    const wrap = el('div', CSS.wrap);
+    ctx.root.append(wrap);
+
+    wrap.append(el('div', 'font-size:15px;font-weight:600', t ? '地图与路网' : 'Map and road network'));
+    wrap.append(el('div', CSS.hint, t
+      ? '一次管理欧卡 + 美卡的全部地图数据：「下载地图服务」会补齐两套游戏的地图视觉（PMTiles）和路网数据，已有的部分自动跳过；「全部删除」会清空两套游戏的全部地图数据。下载后刷新地图页即可。'
+      : 'Manage all ETS2 + ATS map data in one place. "Download map service" fills in visual tiles (PMTiles) and road data for both games, skipping parts that already exist. "Delete all" removes all map data for both games. Refresh the map page afterwards.'));
+
+    const link = el('a', CSS.primary, t ? '打开路网web预览' : 'Open road network web preview');
+    link.href = 'http://127.0.0.1:17890';
+    link.target = '_blank';
+    link.rel = 'noreferrer';
+    link.style.display = 'inline-block';
+    link.style.textDecoration = 'none';
+    wrap.append(link);
+
+    const settings = el('div', CSS.group);
+    settings.append(el('div', 'font-size:13px;font-weight:600', t ? '开关' : 'Switches'));
+    const checks = {};
+    const addCheck = (key, label) => {
+      const row = el('label', 'display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer');
+      const input = el('input');
+      input.type = 'checkbox';
+      row.append(input, document.createTextNode(label));
+      settings.append(row);
+      checks[key] = input;
+    };
+    addCheck('mapUiEnabled', t ? '显示地图页面入口' : 'Show map page entry');
+    addCheck('mapVisualEnabled', t ? '加载地图视觉数据（PMTiles）' : 'Load visual tiles (PMTiles)');
+    addCheck('routeDataEnabled', t ? '启用路网数据（本地路线/偏航/前方设施）' : 'Enable road data (routing/off-route/ahead facilities)');
+    addCheck('mapAutoStop', t ? '游戏退出 30 秒后关闭地图服务' : 'Stop map service 30 s after game exits');
+    addCheck('navServiceEnabled', t ? '启用本地导航服务' : 'Enable local navigation service');
+    addCheck('companyLearningEnabled', t ? '学习公司终点坐标' : 'Learn company destinations');
+    wrap.append(settings);
+
+    const fields = el('div', CSS.group);
+    fields.append(el('div', 'font-size:13px;font-weight:600', t ? '本地服务与阈值' : 'Local service and thresholds'));
+    const inputs = {};
+    const addField = (key, label, placeholder) => {
+      const row = el('div', CSS.row);
+      row.append(el('span', CSS.label, label));
+      const input = el('input', CSS.input);
+      input.type = 'text';
+      input.placeholder = placeholder || '';
+      row.append(input);
+      fields.append(row);
+      inputs[key] = input;
+    };
+    addField('navServiceUrl', t ? '服务地址' : 'Service URL', 'http://127.0.0.1:17890');
+    addField('navOffRouteM', t ? '偏航距离（米）' : 'Off-route (m)', '250');
+    addField('fuelAlertRatio', t ? '低油阈值' : 'Fuel threshold', '0.30');
+    addField('restAlertMinutes', t ? '休息阈值（游戏分钟）' : 'Rest threshold (game min)', '120');
+    addField('damageAlertRatio', t ? '车损阈值' : 'Damage threshold', '0.40');
+    wrap.append(fields);
+
+    const save = el('button', CSS.primary, t ? '保存设置' : 'Save settings');
+    save.type = 'button';
+    wrap.append(save);
+
+    const serviceRow = el('div', CSS.row);
+    const startService = el('button', CSS.btn, t ? '启动地图服务' : 'Start map service');
+    const stopService = el('button', CSS.btn, t ? '停止地图服务' : 'Stop map service');
+    startService.type = 'button';
+    stopService.type = 'button';
+    serviceRow.append(startService, stopService);
+
+    const downloadRow = el('div', CSS.row);
+    const downloadAll = el('button', CSS.primary, t ? '下载地图服务' : 'Download map service');
+    const deleteAll = el('button', CSS.btn, t ? '全部删除' : 'Delete all');
+    for (const b of [downloadAll, deleteAll]) b.type = 'button';
+    downloadRow.append(downloadAll, deleteAll);
+    link.after(downloadRow);
+    downloadRow.after(serviceRow);
+
+    const status = el('div', CSS.status);
+    const msg = el('div', CSS.msg);
+    wrap.append(status, msg);
+    const refresh = el('button', CSS.btn, t ? '刷新状态' : 'Refresh');
+    refresh.type = 'button';
+    wrap.append(refresh);
+    let busy = false;
+
+    const formatBytes = (bytes) => bytes > 0 ? (bytes / 1024 / 1024).toFixed(1) + ' MB' : '—';
+    const setBusy = (value) => {
+      busy = value;
+      for (const b of [save, startService, stopService, downloadAll, deleteAll, refresh]) b.disabled = value;
+    };
+    const render = (s) => {
+      if (!s) return;
+      checks.mapUiEnabled.checked = !!s.mapUiEnabled;
+      checks.mapVisualEnabled.checked = !!s.mapVisualEnabled;
+      checks.routeDataEnabled.checked = !!s.routeDataEnabled;
+      checks.mapAutoStop.checked = !!s.mapAutoStop;
+      checks.navServiceEnabled.checked = !!s.navServiceEnabled;
+      checks.companyLearningEnabled.checked = !!s.companyLearningEnabled;
+      inputs.navServiceUrl.value = s.navServiceUrl || '';
+      inputs.navOffRouteM.value = String(s.navOffRouteM ?? 250);
+      inputs.fuelAlertRatio.value = String(s.fuelAlertRatio ?? 0.3);
+      inputs.restAlertMinutes.value = String(s.restAlertMinutes ?? 120);
+      inputs.damageAlertRatio.value = String(s.damageAlertRatio ?? 0.4);
+      if (s.navServiceUrl) link.href = s.navServiceUrl;
+      const lines = [
+        (s.serviceOnline ? (t ? '服务：在线' : 'Service: online') : (t ? '服务：离线' : 'Service: offline')),
+      ];
+      for (const g of ['ets2', 'ats']) {
+        const d = (s.data || []).find((x) => x.game === g);
+        const visual = d && d.mapTiles ? '✓' : '—';
+        const road = d && d.roadNetwork ? '✓' : '—';
+        const size = d && d.bytes > 0 ? `${t ? '总' : 'total'} ${formatBytes(d.bytes)}` : '';
+        lines.push(`${g.toUpperCase()}  ${t ? '视觉' : 'Visual'}: ${visual}  ${t ? '路网' : 'Road'}: ${road}${size ? '  ' + size : ''}`);
+      }
+      lines.push(`${t ? '数据目录' : 'Data directory'}: ${s.dataRoot || ''}`);
+      status.textContent = lines.filter(Boolean).join('\n');
+    };
+    const load = async () => {
+      try { render(await ctx.invoke('state')); }
+      catch (err) { msg.textContent = err && err.message ? err.message : String(err); }
+    };
+    const run = async (action, text) => {
+      if (busy) return;
+      setBusy(true);
+      msg.textContent = text;
+      try {
+        render(await action());
+        msg.textContent = t ? '完成' : 'Done';
+      } catch (err) {
+        msg.textContent = err && err.message ? err.message : String(err);
+      } finally {
+        setBusy(false);
+      }
+    };
+    const mapSteps = [
+      ['ets2', 'visual', 'mapTiles'],
+      ['ats', 'visual', 'mapTiles'],
+      ['ets2', 'road', 'roadNetwork'],
+      ['ats', 'road', 'roadNetwork'],
+    ];
+    const downloadEverything = async () => {
+      if (busy) return;
+      setBusy(true);
+      try {
+        let state = await ctx.invoke('state');
+        const pending = mapSteps.filter(([g, , key]) => {
+          const d = (state.data || []).find((x) => x.game === g);
+          return !d || !d[key];
+        });
+        if (!pending.length) {
+          render(state);
+          msg.textContent = t ? '两套地图数据都已完整，无需下载。' : 'All map data is already present; nothing to download.';
+          return;
+        }
+        for (const [g, part] of pending) {
+          const partName = part === 'visual' ? (t ? '地图视觉' : 'visual') : (t ? '路网' : 'road data');
+          msg.textContent = `${t ? '下载中' : 'Downloading'}: ${g.toUpperCase()} ${partName}…`;
+          state = await ctx.invoke('download', [g, part]);
+        }
+        render(state);
+        msg.textContent = t ? '地图服务下载完成；刷新地图页即可。' : 'Map service download finished. Refresh the map page.';
+      } catch (err) {
+        msg.textContent = err && err.message ? err.message : String(err);
+      } finally {
+        setBusy(false);
+      }
+    };
+    const deleteEverything = async () => {
+      if (busy) return;
+      if (!confirm(t ? '删除欧卡和美卡的全部地图视觉与路网数据？' : 'Delete all visual and road data for ETS2 and ATS?')) return;
+      setBusy(true);
+      try {
+        let state = null;
+        for (const [g, part] of [['ets2', 'visual'], ['ets2', 'road'], ['ats', 'visual'], ['ats', 'road']]) {
+          state = await ctx.invoke('delete', [g, part]);
+        }
+        render(state || await ctx.invoke('state'));
+        msg.textContent = t ? '全部地图数据已删除。' : 'All map data deleted.';
+      } catch (err) {
+        msg.textContent = err && err.message ? err.message : String(err);
+      } finally {
+        setBusy(false);
+      }
+    };
+    save.addEventListener('click', () => run(() => ctx.invoke('setConfig', [{
+      mapUiEnabled: checks.mapUiEnabled.checked,
+      mapVisualEnabled: checks.mapVisualEnabled.checked,
+      routeDataEnabled: checks.routeDataEnabled.checked,
+      mapAutoStop: checks.mapAutoStop.checked,
+      navServiceEnabled: checks.navServiceEnabled.checked,
+      companyLearningEnabled: checks.companyLearningEnabled.checked,
+      navServiceUrl: inputs.navServiceUrl.value.trim(),
+      navOffRouteM: Number(inputs.navOffRouteM.value),
+      fuelAlertRatio: Number(inputs.fuelAlertRatio.value),
+      restAlertMinutes: Number(inputs.restAlertMinutes.value),
+      damageAlertRatio: Number(inputs.damageAlertRatio.value),
+    }]), t ? '保存中…' : 'Saving…'));
+    startService.addEventListener('click', () => run(() => ctx.invoke('startService'), t ? '启动中…' : 'Starting…'));
+    stopService.addEventListener('click', () => run(() => ctx.invoke('stopService'), t ? '停止中…' : 'Stopping…'));
+    downloadAll.addEventListener('click', () => { void downloadEverything(); });
+    deleteAll.addEventListener('click', () => { void deleteEverything(); });
+    refresh.addEventListener('click', load);
+    void load();
+  },
+};
+
+export default { panels: { install: installPanel, cities: citiesPanel, map: mapPanel } };
+

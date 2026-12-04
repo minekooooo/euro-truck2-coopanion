@@ -557,7 +557,22 @@
     "guymon": "盖蒙",
     "dalhart": "达尔哈特",
     "colby": "科尔比",
-    "mccook": "麦库克"
+    "mccook": "麦库克",
+    "akureyri": "阿克雷里",
+    "blonduos": "布伦迪欧斯",
+    "borgarnes": "博尔加内斯",
+    "egilsstadir": "埃伊尔斯塔济",
+    "hofn": "赫本",
+    "holmavik": "霍尔马维克",
+    "husavik": "胡萨维克",
+    "isafjordur": "伊萨菲厄泽",
+    "keflavik": "凯夫拉维克",
+    "olafsvik": "欧拉夫斯维克",
+    "patreksfjord": "帕特雷克斯菲厄泽",
+    "reykjavik": "雷克雅未克",
+    "selfoss": "塞尔福斯",
+    "thorshofn": "索尔斯港",
+    "vik": "维克"
   },
   "regions": {
     "Österreich": "奥地利",

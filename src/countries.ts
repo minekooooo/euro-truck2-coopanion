@@ -32,6 +32,15 @@ export interface CountryCrossing {
 
 interface BorderFile {
   borders?: Array<Partial<BorderPoint>>;
+  regions?: Array<Partial<CountryRegion>>;
+}
+
+interface CountryRegion {
+  name: string;
+  minX: number;
+  maxX: number;
+  minZ: number;
+  maxZ: number;
 }
 
 const DEFAULT_CORRIDOR_M = 80;
@@ -40,6 +49,8 @@ const COOLDOWN_MS = 30_000;
 
 export class CountryBook {
   private borders: BorderPoint[] = [];
+  private regions: CountryRegion[] = [];
+  private readonly insideRegions = new Set<string>();
   private previous: { x: number; z: number } | null = null;
   private readonly lastCross = new Map<string, number>();
 
@@ -71,6 +82,16 @@ export class CountryBook {
           source: String(item.source || ''),
         });
       }
+      for (const item of raw.regions ?? []) {
+        const name = String(item.name || '').trim();
+        const minX = Number(item.minX);
+        const maxX = Number(item.maxX);
+        const minZ = Number(item.minZ);
+        const maxZ = Number(item.maxZ);
+        if (!name || ![minX, maxX, minZ, maxZ].every(Number.isFinite)) continue;
+        if (minX >= maxX || minZ >= maxZ) continue;
+        this.regions.push({ name, minX, maxX, minZ, maxZ });
+      }
     } catch {
       // A missing or malformed border file just disables country detection.
     }
@@ -95,6 +116,36 @@ export class CountryBook {
       this.previous = null;
       return null;
     }
+    // Island countries have no land border plane. Entering their coarse
+    // region still produces a country crossing, including after a ferry jump.
+    const region = this.regions.find((candidate) =>
+      x >= candidate.minX && x <= candidate.maxX && z >= candidate.minZ && z <= candidate.maxZ,
+    );
+    if (region) {
+      this.previous = { x, z };
+      if (!this.insideRegions.has(region.name)) {
+        this.insideRegions.add(region.name);
+        return {
+          border: {
+            id: `region_${region.name.toLowerCase()}`,
+            x,
+            z,
+            nx: 0,
+            nz: 0,
+            forwardCountry: 0,
+            backwardCountry: 0,
+            forwardName: '',
+            backwardName: region.name,
+            source: 'region',
+          },
+          country: region.name,
+          fromCountry: '',
+          direction: 'forward',
+        };
+      }
+      return null;
+    }
+    this.insideRegions.clear();
     if (!this.previous) {
       this.previous = { x, z };
       return null;

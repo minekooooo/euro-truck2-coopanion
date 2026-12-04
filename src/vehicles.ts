@@ -31,8 +31,15 @@ export function vehicleBrandName(brand: string, truckName = ''): string {
   return raw || truckName.trim() || '这辆车';
 }
 
-export function vehicleIdentity(brand: string, truckName: string, truckId: string): string {
+export function vehicleIdentity(
+  brand: string,
+  truckName: string,
+  truckId: string,
+  licensePlate = '',
+): string {
   const id = truckId.trim();
-  if (id) return id;
-  return `${brand.trim().toLowerCase()}|${truckName.trim().toLowerCase()}`;
+  const plate = licensePlate.trim();
+  // 同型号的两台车 truck.id 相同，车牌才能区分开（换车要重新欢迎一次）。
+  if (id) return plate ? `${id}|${plate}` : id;
+  return `${brand.trim().toLowerCase()}|${truckName.trim().toLowerCase()}${plate ? `|${plate}` : ''}`;
 }

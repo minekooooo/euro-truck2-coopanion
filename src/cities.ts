@@ -4,8 +4,9 @@
  * small local database of city centres is the reliable way to announce entering
  * one.
  */
-import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { geoToGame } from './coords.ts';
 import type { Ets2Telemetry } from './telemetry.ts';
 
 export type CitySource = 'auto' | 'manual' | 'map';
@@ -55,8 +56,24 @@ function cleanName(value: unknown): string {
   return typeof value === 'string' ? value.trim().replace(/\s+/g, ' ').slice(0, 80) : '';
 }
 
+function pointInRing(point: [number, number], ring: number[][]): boolean {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i, i += 1) {
+    const a = ring[i]!;
+    const b = ring[j]!;
+    if (!a || !b) continue;
+    const intersects = ((a[1]! > point[1]) !== (b[1]! > point[1])) &&
+      point[0] < ((b[0]! - a[0]!) * (point[1] - a[1]!)) / ((b[1]! - a[1]!) || Number.EPSILON) + a[0]!;
+    if (intersects) inside = !inside;
+  }
+  return inside;
+}
+
 export class CityBook {
   private points: CityPoint[] = [];
+  private readonly boundaries = new Map<string, number[][][][]>();
+  private boundariesMtime = 0;
+  private boundariesCheckedAt = 0;
   private currentId: string | null = null;
   private initialized = false;
 
@@ -64,9 +81,13 @@ export class CityBook {
     private readonly userPath: string,
     private readonly config: CityConfig,
     private readonly packagedPath = fileURLToPath(new URL('../assets/cities.json', import.meta.url)),
+    private readonly game: 'ets2' | 'ats' = 'ets2',
+    private readonly boundariesPath?: string,
+    private readonly packagedBoundariesPath?: string,
   ) {
     this.loadBuiltin();
     this.loadUser();
+    this.loadBoundaries();
   }
 
   get count(): number {
@@ -251,6 +272,94 @@ export class CityBook {
       .slice(0, Math.max(1, Math.min(1000, limit)));
   }
 
+  private loadBoundaries(): void {
+    this.boundaries.clear();
+    this.boundariesMtime = 0;
+    this.loadBoundaryFile(this.packagedBoundariesPath, false);
+    this.loadBoundaryFile(this.boundariesPath, true);
+  }
+
+  private loadBoundaryFile(path: string | undefined, userFile: boolean): void {
+    if (!path || !existsSync(path)) return;
+    try {
+      if (userFile) this.boundariesMtime = statSync(path).mtimeMs;
+
+      const raw = JSON.parse(readFileSync(path, 'utf8')) as {
+        features?: Array<{
+          properties?: { cityToken?: string; cityName?: string };
+          geometry?: { type?: string; coordinates?: unknown };
+        }>;
+      };
+      for (const feature of raw.features ?? []) {
+        const token = String(feature.properties?.cityToken ?? '').trim().toLowerCase();
+        const name = String(feature.properties?.cityName ?? '').trim().toLowerCase();
+        if (!token && !name) continue;
+        const geometry = feature.geometry;
+        if (!geometry || (geometry.type !== 'Polygon' && geometry.type !== 'MultiPolygon')) continue;
+        const polygons = geometry.type === 'Polygon'
+          ? [geometry.coordinates]
+          : geometry.coordinates;
+        if (!Array.isArray(polygons)) continue;
+        const converted: number[][][][] = [];
+        for (const polygon of polygons) {
+          if (!Array.isArray(polygon)) continue;
+          const rings: number[][][] = [];
+          for (const ring of polygon) {
+            if (!Array.isArray(ring)) continue;
+            const points: number[][] = [];
+            for (const coordinate of ring) {
+              if (!Array.isArray(coordinate) || coordinate.length < 2) continue;
+              const point = geoToGame(this.game, Number(coordinate[0]), Number(coordinate[1]));
+              if (Number.isFinite(point.x) && Number.isFinite(point.z)) points.push([point.x, point.z]);
+            }
+            if (points.length >= 3) rings.push(points);
+          }
+          if (rings.length) converted.push(rings);
+        }
+        if (!converted.length) continue;
+        if (token) this.boundaries.set(token, converted);
+        if (name) this.boundaries.set(name, converted);
+      }
+    } catch {
+      // Invalid user boundaries fall back to packaged boundaries / city areas.
+    }
+  }
+
+  private insideBoundary(city: CityPoint, x: number, z: number): boolean | null {
+    const polygons = this.boundaries.get(city.token?.toLowerCase() ?? '')
+      ?? this.boundaries.get(city.name.toLowerCase());
+    if (!polygons) return null;
+    return polygons.some((polygon) => {
+      if (!polygon.length || !pointInRing([x, z], polygon[0]!)) return false;
+      return !polygon.slice(1).some((hole) => pointInRing([x, z], hole));
+    });
+  }
+
+  private insideCity(city: CityPoint, x: number, z: number, scale = 1): boolean {
+    const boundary = this.insideBoundary(city, x, z);
+    if (boundary !== null) return boundary;
+    const width = city.widthM ?? 0;
+    const height = city.heightM ?? 0;
+    if (width >= 200 && height >= 200) {
+      return Math.abs(x - city.x) <= (width / 2) * scale &&
+        Math.abs(z - city.z) <= (height / 2) * scale;
+    }
+    return distance(x, z, city.x, city.z) <= city.radiusM * scale;
+  }
+
+  private refreshBoundariesIfChanged(): void {
+    if (!this.boundariesPath) return;
+    const now = Date.now();
+    if (now - this.boundariesCheckedAt < 1000) return;
+    this.boundariesCheckedAt = now;
+    try {
+      const mtime = existsSync(this.boundariesPath) ? statSync(this.boundariesPath).mtimeMs : 0;
+      if (mtime !== this.boundariesMtime) this.loadBoundaries();
+    } catch {
+      // A transient stat failure keeps the previously loaded boundaries.
+    }
+  }
+
   /** Last telemetry passed to detect(), used for the panel's distance labels. */
   private latestTelemetry: Ets2Telemetry | null = null;
 
@@ -261,6 +370,7 @@ export class CityBook {
    */
   detect(telemetry: Ets2Telemetry): CityPoint | null {
     this.latestTelemetry = telemetry;
+    this.refreshBoundariesIfChanged();
     if (!telemetry.connected || telemetry.paused) return null;
     const x = telemetry.truck.world.x;
     const z = telemetry.truck.world.z;
@@ -275,9 +385,8 @@ export class CityBook {
     let candidate: CityPoint | null = null;
     let candidateDistance = Infinity;
     for (const point of this.points) {
-      const radius = point.radiusM || this.config.cityRadiusM;
       const d = distance(x, z, point.x, point.z);
-      if (d <= radius && d < candidateDistance) {
+      if (this.insideCity(point, x, z) && d < candidateDistance) {
         candidate = point;
         candidateDistance = d;
       }
@@ -286,7 +395,9 @@ export class CityBook {
     if (!candidate) {
       if (this.currentId) {
         const old = this.points.find((p) => p.id === this.currentId);
-        if (old && distance(x, z, old.x, old.z) > old.radiusM * 1.25) this.currentId = null;
+        // Leave a little more slowly than we enter, but still use the same
+        // point-in-polygon/rectangle/circle definition.
+        if (old && !this.insideCity(old, x, z, 1.15)) this.currentId = null;
       }
       return null;
     }

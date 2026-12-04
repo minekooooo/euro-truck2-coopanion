@@ -633,7 +633,7 @@
       "id": "border_25",
       "x": 22234.641,
       "z": 11394.797,
-      "nx": -0,
+      "nx": 0,
       "nz": -1,
       "forwardCountry": 1,
       "backwardCountry": 3,
@@ -645,7 +645,7 @@
       "id": "border_26",
       "x": 23747.68,
       "z": 11605.145,
-      "nx": -0,
+      "nx": 0,
       "nz": -1,
       "forwardCountry": 11,
       "backwardCountry": 3,
@@ -969,7 +969,7 @@
       "id": "border_53",
       "x": -3564.262,
       "z": 17228.098,
-      "nx": -0,
+      "nx": 0,
       "nz": 1,
       "forwardCountry": 5,
       "backwardCountry": 1,
@@ -1582,7 +1582,7 @@
       "x": -12389.203,
       "z": 37156.059,
       "nx": -1,
-      "nz": -0,
+      "nz": 0,
       "forwardCountry": 6,
       "backwardCountry": 4,
       "forwardName": "Italia",
@@ -2548,6 +2548,15 @@
       "forwardName": "Россия",
       "backwardName": "Suomi",
       "source": "dlc_polar.scs"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Iceland",
+      "minX": -82000,
+      "maxX": -47000,
+      "minZ": -118000,
+      "maxZ": -87000
     }
   ]
 }

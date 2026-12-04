@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "source": "ETS2 map CityArea (base_map.scs + official map DLC)",
-  "generated_at": "2026-10-29T16:36:04.0879924+00:00",
+  "source": "ETS2 map CityArea (base_map.scs + official map DLC + dlc_iceland.scs)",
+  "generated_at": "2026-11-12T12:11:45.024Z",
   "cities": [
     {
       "token": "a_coruna",
@@ -59,6 +59,17 @@
       "source": "dlc_fr.scs"
     },
     {
+      "token": "akureyri",
+      "name": "Akureyri",
+      "country": "iceland",
+      "x": -61543.316,
+      "z": -103979.336,
+      "radius_m": 970.6,
+      "width_m": 1333.9,
+      "height_m": 1941.1,
+      "source": "dlc_iceland.scs"
+    },
+    {
       "token": "albacete",
       "name": "Albacete",
       "country": "spain",
@@ -68,6 +79,28 @@
       "width_m": 1051.7,
       "height_m": 1543.7,
       "source": "dlc_iberia.scs"
+    },
+    {
+      "token": "alban",
+      "name": "Saint-Alban-du-Rhône",
+      "country": "france",
+      "x": -25953.586,
+      "z": 28966.344,
+      "radius_m": 500,
+      "width_m": 500,
+      "height_m": 500,
+      "source": "dlc_fr.scs"
+    },
+    {
+      "token": "alesund",
+      "name": "Ålesund",
+      "country": "norway",
+      "x": -7676.777,
+      "z": -67180.297,
+      "radius_m": 1304.8,
+      "width_m": 2609.6,
+      "height_m": 1001.4,
+      "source": "dlc_polar.scs"
     },
     {
       "token": "algeciras",
@@ -158,6 +191,17 @@
       "source": "base_map.scs"
     },
     {
+      "token": "argostoli",
+      "name": "Αργοστόλι",
+      "country": "greece",
+      "x": 41635.23,
+      "z": 71501.188,
+      "radius_m": 500,
+      "width_m": 824.6,
+      "height_m": 527.2,
+      "source": "dlc_greece.scs"
+    },
+    {
       "token": "arvidsjaur",
       "name": "Arvidsjaur",
       "country": "sweden",
@@ -167,6 +211,17 @@
       "width_m": 927.9,
       "height_m": 726.2,
       "source": "dlc_polar.scs"
+    },
+    {
+      "token": "athens",
+      "name": "Αθήνα",
+      "country": "greece",
+      "x": 56730.625,
+      "z": 69973.641,
+      "radius_m": 1580.4,
+      "width_m": 2602.3,
+      "height_m": 3160.8,
+      "source": "dlc_greece.scs"
     },
     {
       "token": "bacau",
@@ -202,15 +257,15 @@
       "source": "dlc_iberia.scs"
     },
     {
-      "token": "bystrica",
-      "name": "Banská Bystrica",
-      "country": "slovakia",
-      "x": 32657.582,
-      "z": 10660.477,
-      "radius_m": 500,
-      "width_m": 800,
-      "height_m": 600,
-      "source": "dlc_east.scs"
+      "token": "banja_luka",
+      "name": "Бања Лука",
+      "country": "bosnia",
+      "x": 26087.238,
+      "z": 33213.336,
+      "radius_m": 845.1,
+      "width_m": 1690.1,
+      "height_m": 1555.2,
+      "source": "dlc_balkan_w.scs"
     },
     {
       "token": "barcelona",
@@ -268,6 +323,17 @@
       "source": "dlc_iberia.scs"
     },
     {
+      "token": "beograd",
+      "name": "Београд",
+      "country": "serbia",
+      "x": 39346.898,
+      "z": 32055.289,
+      "radius_m": 849,
+      "width_m": 1698,
+      "height_m": 1243.9,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
       "token": "bergen",
       "name": "Bergen",
       "country": "norway",
@@ -312,6 +378,28 @@
       "source": "dlc_east.scs"
     },
     {
+      "token": "bihac",
+      "name": "Бихаћ",
+      "country": "bosnia",
+      "x": 21009.559,
+      "z": 32916.129,
+      "radius_m": 809,
+      "width_m": 1618,
+      "height_m": 1134.2,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
+      "token": "bijelo_polje",
+      "name": "Бијело Поље",
+      "country": "montenegro",
+      "x": 36468.273,
+      "z": 42021.973,
+      "radius_m": 500,
+      "width_m": 789.1,
+      "height_m": 600,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
       "token": "bilbao",
       "name": "Bilbao",
       "country": "spain",
@@ -332,6 +420,28 @@
       "width_m": 1000,
       "height_m": 1000,
       "source": "base_map.scs"
+    },
+    {
+      "token": "bitola",
+      "name": "Битола",
+      "country": "macedonia",
+      "x": 45069.074,
+      "z": 52764.633,
+      "radius_m": 500.1,
+      "width_m": 1000.3,
+      "height_m": 800,
+      "source": "base_map.scs"
+    },
+    {
+      "token": "blonduos",
+      "name": "Blönduós",
+      "country": "iceland",
+      "x": -65428.66,
+      "z": -105902.344,
+      "radius_m": 498.9,
+      "width_m": 918.1,
+      "height_m": 997.8,
+      "source": "dlc_iceland.scs"
     },
     {
       "token": "bodo",
@@ -378,6 +488,17 @@
       "source": "dlc_fr.scs"
     },
     {
+      "token": "borgarnes",
+      "name": "Borgarnes",
+      "country": "iceland",
+      "x": -71850.547,
+      "z": -101991.5,
+      "radius_m": 641.6,
+      "width_m": 833.6,
+      "height_m": 1283.2,
+      "source": "dlc_iceland.scs"
+    },
+    {
       "token": "borlange",
       "name": "Borlänge",
       "country": "sweden",
@@ -400,17 +521,6 @@
       "source": "dlc_fr.scs"
     },
     {
-      "token": "bratislava",
-      "name": "Bratislava",
-      "country": "slovakia",
-      "x": 24823.297,
-      "z": 14811.02,
-      "radius_m": 800,
-      "width_m": 1600,
-      "height_m": 800,
-      "source": "base_map.scs"
-    },
-    {
       "token": "brasov",
       "name": "Brașov",
       "country": "romania",
@@ -420,6 +530,17 @@
       "width_m": 800,
       "height_m": 800,
       "source": "dlc_balkan_e.scs"
+    },
+    {
+      "token": "bratislava",
+      "name": "Bratislava",
+      "country": "slovakia",
+      "x": 24823.297,
+      "z": 14811.02,
+      "radius_m": 800,
+      "width_m": 1600,
+      "height_m": 800,
+      "source": "base_map.scs"
     },
     {
       "token": "bremen",
@@ -488,6 +609,17 @@
       "source": "dlc_east.scs"
     },
     {
+      "token": "burgas",
+      "name": "Бургас",
+      "country": "bulgaria",
+      "x": 68297.172,
+      "z": 40860.668,
+      "radius_m": 1500,
+      "width_m": 3000,
+      "height_m": 2000,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
       "token": "burgos",
       "name": "Burgos",
       "country": "spain",
@@ -497,6 +629,17 @@
       "width_m": 1000,
       "height_m": 1131.7,
       "source": "dlc_iberia.scs"
+    },
+    {
+      "token": "bystrica",
+      "name": "Banská Bystrica",
+      "country": "slovakia",
+      "x": 32657.582,
+      "z": 10660.477,
+      "radius_m": 500,
+      "width_m": 800,
+      "height_m": 600,
+      "source": "dlc_east.scs"
     },
     {
       "token": "cagliari",
@@ -519,6 +662,17 @@
       "width_m": 1600,
       "height_m": 1000,
       "source": "base_map.scs"
+    },
+    {
+      "token": "calarasi",
+      "name": "Călărași",
+      "country": "romania",
+      "x": 66074.625,
+      "z": 31237.844,
+      "radius_m": 950,
+      "width_m": 1900,
+      "height_m": 1000,
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "calvi",
@@ -609,6 +763,28 @@
       "source": "dlc_balkan_e.scs"
     },
     {
+      "token": "chania",
+      "name": "Χανιά",
+      "country": "greece",
+      "x": 58022.73,
+      "z": 84913.609,
+      "radius_m": 839.8,
+      "width_m": 1679.7,
+      "height_m": 830.9,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "chios",
+      "name": "Χίος",
+      "country": "greece",
+      "x": 66300.016,
+      "z": 66254.328,
+      "radius_m": 709.8,
+      "width_m": 734.2,
+      "height_m": 1419.5,
+      "source": "dlc_greece.scs"
+    },
+    {
       "token": "ciudad_real",
       "name": "Ciudad Real",
       "country": "spain",
@@ -675,6 +851,17 @@
       "source": "dlc_balkan_e.scs"
     },
     {
+      "token": "cordoba",
+      "name": "Córdoba",
+      "country": "spain",
+      "x": -74312.469,
+      "z": 60856.914,
+      "radius_m": 1000,
+      "width_m": 2000,
+      "height_m": 1000,
+      "source": "dlc_iberia.scs"
+    },
+    {
       "token": "corticadas",
       "name": "Cortiçadas de Lavre",
       "country": "portugal",
@@ -694,28 +881,6 @@
       "radius_m": 1000,
       "width_m": 2000,
       "height_m": 1400,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "cordoba",
-      "name": "Córdoba",
-      "country": "spain",
-      "x": -74312.469,
-      "z": 60856.914,
-      "radius_m": 1000,
-      "width_m": 2000,
-      "height_m": 1000,
-      "source": "dlc_iberia.scs"
-    },
-    {
-      "token": "calarasi",
-      "name": "Călărași",
-      "country": "romania",
-      "x": 66074.625,
-      "z": 31237.844,
-      "radius_m": 950,
-      "width_m": 1900,
-      "height_m": 1000,
       "source": "dlc_balkan_e.scs"
     },
     {
@@ -851,6 +1016,17 @@
       "source": "dlc_balkan_e.scs"
     },
     {
+      "token": "egilsstadir",
+      "name": "Egilsstaðir",
+      "country": "iceland",
+      "x": -54785.672,
+      "z": -97804.953,
+      "radius_m": 790.3,
+      "width_m": 796.6,
+      "height_m": 1580.5,
+      "source": "dlc_iceland.scs"
+    },
+    {
       "token": "eindhoven",
       "name": "Eindhoven",
       "country": "netherlands",
@@ -893,6 +1069,17 @@
       "width_m": 1150,
       "height_m": 800,
       "source": "dlc_north.scs"
+    },
+    {
+      "token": "evora",
+      "name": "Évora",
+      "country": "portugal",
+      "x": -86917.195,
+      "z": 54569.414,
+      "radius_m": 525,
+      "width_m": 1050,
+      "height_m": 1050,
+      "source": "dlc_iberia.scs"
     },
     {
       "token": "falun",
@@ -983,6 +1170,17 @@
       "source": "dlc_balkan_e.scs"
     },
     {
+      "token": "gavle",
+      "name": "Gävle",
+      "country": "sweden",
+      "x": 23433.863,
+      "z": -56184.734,
+      "radius_m": 1334.5,
+      "width_m": 2669,
+      "height_m": 1977.2,
+      "source": "dlc_polar.scs"
+    },
+    {
       "token": "gdansk",
       "name": "Gdańsk",
       "country": "poland",
@@ -1016,17 +1214,6 @@
       "source": "base_map.scs"
     },
     {
-      "token": "genova",
-      "name": "Genova",
-      "country": "italy",
-      "x": -8032.254,
-      "z": 35376.102,
-      "radius_m": 1200,
-      "width_m": 2400,
-      "height_m": 1000,
-      "source": "base_map.scs"
-    },
-    {
       "token": "geneve",
       "name": "Genève",
       "country": "switzerland",
@@ -1035,6 +1222,17 @@
       "radius_m": 811.4,
       "width_m": 1454.8,
       "height_m": 1622.9,
+      "source": "base_map.scs"
+    },
+    {
+      "token": "genova",
+      "name": "Genova",
+      "country": "italy",
+      "x": -8032.254,
+      "z": 35376.102,
+      "radius_m": 1200,
+      "width_m": 2400,
+      "height_m": 1000,
       "source": "base_map.scs"
     },
     {
@@ -1069,6 +1267,17 @@
       "width_m": 900,
       "height_m": 700,
       "source": "dlc_fr.scs"
+    },
+    {
+      "token": "goteborg",
+      "name": "Göteborg",
+      "country": "sweden",
+      "x": 8341.203,
+      "z": -39574.582,
+      "radius_m": 500,
+      "width_m": 700,
+      "height_m": 800,
+      "source": "dlc_north.scs"
     },
     {
       "token": "granada",
@@ -1124,28 +1333,6 @@
       "width_m": 800,
       "height_m": 600,
       "source": "dlc_iberia.scs"
-    },
-    {
-      "token": "gavle",
-      "name": "Gävle",
-      "country": "sweden",
-      "x": 23433.863,
-      "z": -56184.734,
-      "radius_m": 1334.5,
-      "width_m": 2669,
-      "height_m": 1977.2,
-      "source": "dlc_polar.scs"
-    },
-    {
-      "token": "goteborg",
-      "name": "Göteborg",
-      "country": "sweden",
-      "x": 8341.203,
-      "z": -39574.582,
-      "radius_m": 500,
-      "width_m": 700,
-      "height_m": 800,
-      "source": "dlc_north.scs"
     },
     {
       "token": "hamar",
@@ -1225,6 +1412,17 @@
       "source": "dlc_balt.scs"
     },
     {
+      "token": "heraklion",
+      "name": "Ηράκλειο",
+      "country": "greece",
+      "x": 66307.047,
+      "z": 85679.656,
+      "radius_m": 1046.1,
+      "width_m": 1004.3,
+      "height_m": 2092.2,
+      "source": "dlc_greece.scs"
+    },
+    {
       "token": "hirtshals",
       "name": "Hirtshals",
       "country": "denmark",
@@ -1234,6 +1432,28 @@
       "width_m": 1300,
       "height_m": 700,
       "source": "dlc_north.scs"
+    },
+    {
+      "token": "hofn",
+      "name": "Höfn í Hornafirði",
+      "country": "iceland",
+      "x": -58623.047,
+      "z": -93265.164,
+      "radius_m": 324.3,
+      "width_m": 613.1,
+      "height_m": 648.6,
+      "source": "dlc_iceland.scs"
+    },
+    {
+      "token": "holmavik",
+      "name": "Hólmavík",
+      "country": "iceland",
+      "x": -68085.797,
+      "z": -107730.547,
+      "radius_m": 167.4,
+      "width_m": 334.8,
+      "height_m": 230.7,
+      "source": "dlc_iceland.scs"
     },
     {
       "token": "honningsvag",
@@ -1280,6 +1500,17 @@
       "source": "dlc_balkan_e.scs"
     },
     {
+      "token": "husavik",
+      "name": "Húsavík",
+      "country": "iceland",
+      "x": -58118.621,
+      "z": -106159.859,
+      "radius_m": 1202.2,
+      "width_m": 1000.6,
+      "height_m": 2404.3,
+      "source": "dlc_iceland.scs"
+    },
+    {
       "token": "iasi",
       "name": "Iași",
       "country": "romania",
@@ -1300,6 +1531,39 @@
       "width_m": 1600,
       "height_m": 800,
       "source": "base_map.scs"
+    },
+    {
+      "token": "ioannina",
+      "name": "Ιωάννινα",
+      "country": "greece",
+      "x": 42243.945,
+      "z": 61480.391,
+      "radius_m": 1002.6,
+      "width_m": 1109.1,
+      "height_m": 2005.1,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "isafjordur",
+      "name": "Ísafjörður",
+      "country": "iceland",
+      "x": -71044.281,
+      "z": -112499.062,
+      "radius_m": 334.8,
+      "width_m": 669.5,
+      "height_m": 528,
+      "source": "dlc_iceland.scs"
+    },
+    {
+      "token": "istanbul",
+      "name": "İstanbul",
+      "country": "turkey",
+      "x": 75753.5,
+      "z": 47623.953,
+      "radius_m": 2100,
+      "width_m": 4200,
+      "height_m": 4000,
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "ivalo",
@@ -1324,17 +1588,6 @@
       "source": "dlc_polar.scs"
     },
     {
-      "token": "jyvaskyla",
-      "name": "Jyväskylä",
-      "country": "finland",
-      "x": 44465.281,
-      "z": -67217.297,
-      "radius_m": 1424.8,
-      "width_m": 2849.6,
-      "height_m": 2118.8,
-      "source": "dlc_polar.scs"
-    },
-    {
       "token": "jonkoping",
       "name": "Jönköping",
       "country": "sweden",
@@ -1346,6 +1599,17 @@
       "source": "dlc_north.scs"
     },
     {
+      "token": "jyvaskyla",
+      "name": "Jyväskylä",
+      "country": "finland",
+      "x": 44465.281,
+      "z": -67217.297,
+      "radius_m": 1424.8,
+      "width_m": 2849.6,
+      "height_m": 2118.8,
+      "source": "dlc_polar.scs"
+    },
+    {
       "token": "kajaani",
       "name": "Kajaani",
       "country": "finland",
@@ -1355,6 +1619,28 @@
       "width_m": 1204.8,
       "height_m": 815.5,
       "source": "dlc_polar.scs"
+    },
+    {
+      "token": "kalamata",
+      "name": "Καλαμάτα",
+      "country": "greece",
+      "x": 50786.137,
+      "z": 77044.859,
+      "radius_m": 965.9,
+      "width_m": 1931.7,
+      "height_m": 1449.1,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "kaliningrad",
+      "name": "Калининград",
+      "country": "russia",
+      "x": 33466.656,
+      "z": -23003.977,
+      "radius_m": 700,
+      "width_m": 1400,
+      "height_m": 1000,
+      "source": "dlc_balt.scs"
     },
     {
       "token": "kalmar",
@@ -1379,6 +1665,17 @@
       "source": "dlc_north.scs"
     },
     {
+      "token": "karakaj",
+      "name": "Каракај",
+      "country": "bosnia",
+      "x": 34239.141,
+      "z": 33679.965,
+      "radius_m": 500,
+      "width_m": 877.8,
+      "height_m": 951.3,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
       "token": "karesuando",
       "name": "Karesuando",
       "country": "sweden",
@@ -1388,6 +1685,17 @@
       "width_m": 1133.6,
       "height_m": 762.6,
       "source": "dlc_polar.scs"
+    },
+    {
+      "token": "karlovo",
+      "name": "Карлово",
+      "country": "bulgaria",
+      "x": 58056.387,
+      "z": 42037.73,
+      "radius_m": 550,
+      "width_m": 1100,
+      "height_m": 800,
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "karlskrona",
@@ -1445,6 +1753,28 @@
       "source": "dlc_balt.scs"
     },
     {
+      "token": "kavala",
+      "name": "Καβάλα",
+      "country": "greece",
+      "x": 57735.344,
+      "z": 52340.832,
+      "radius_m": 782.1,
+      "width_m": 1564.2,
+      "height_m": 1428,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "keflavik",
+      "name": "Keflavík",
+      "country": "iceland",
+      "x": -76116.43,
+      "z": -99255.523,
+      "radius_m": 883,
+      "width_m": 1765.9,
+      "height_m": 716.1,
+      "source": "dlc_iceland.scs"
+    },
+    {
       "token": "kiel",
       "name": "Kiel",
       "country": "germany",
@@ -1500,6 +1830,17 @@
       "source": "dlc_balt.scs"
     },
     {
+      "token": "kobenhavn",
+      "name": "København",
+      "country": "denmark",
+      "x": 7850.504,
+      "z": -28156.82,
+      "radius_m": 1143.3,
+      "width_m": 2286.6,
+      "height_m": 1417.8,
+      "source": "dlc_north.scs"
+    },
+    {
       "token": "kokkola",
       "name": "Kokkola",
       "country": "finland",
@@ -1511,6 +1852,17 @@
       "source": "dlc_polar.scs"
     },
     {
+      "token": "koln",
+      "name": "Köln",
+      "country": "germany",
+      "x": -12548.582,
+      "z": -2454.242,
+      "radius_m": 1122.3,
+      "width_m": 2184.8,
+      "height_m": 2244.6,
+      "source": "base_map.scs"
+    },
+    {
       "token": "koper",
       "name": "Koper",
       "country": "slovenia",
@@ -1520,6 +1872,17 @@
       "width_m": 1000,
       "height_m": 953.8,
       "source": "base_map.scs"
+    },
+    {
+      "token": "kosice",
+      "name": "Košice",
+      "country": "slovakia",
+      "x": 39843.918,
+      "z": 10474.383,
+      "radius_m": 500,
+      "width_m": 1000,
+      "height_m": 1000,
+      "source": "dlc_east.scs"
     },
     {
       "token": "kotka",
@@ -1544,15 +1907,26 @@
       "source": "base_map.scs"
     },
     {
-      "token": "kosice",
-      "name": "Košice",
-      "country": "slovakia",
-      "x": 39843.918,
-      "z": 10474.383,
+      "token": "kozloduy",
+      "name": "Козлодуй",
+      "country": "bulgaria",
+      "x": 52658.152,
+      "z": 36227.293,
       "radius_m": 500,
-      "width_m": 1000,
-      "height_m": 1000,
-      "source": "dlc_east.scs"
+      "width_m": 300,
+      "height_m": 300,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
+      "token": "kragujevac",
+      "name": "Крагујевац",
+      "country": "serbia",
+      "x": 40681.152,
+      "z": 36662.633,
+      "radius_m": 800,
+      "width_m": 1600,
+      "height_m": 1300,
+      "source": "dlc_balkan_w.scs"
     },
     {
       "token": "krakow",
@@ -1621,50 +1995,6 @@
       "source": "dlc_polar.scs"
     },
     {
-      "token": "koln",
-      "name": "Köln",
-      "country": "germany",
-      "x": -12548.582,
-      "z": -2454.242,
-      "radius_m": 1122.3,
-      "width_m": 2184.8,
-      "height_m": 2244.6,
-      "source": "base_map.scs"
-    },
-    {
-      "token": "kobenhavn",
-      "name": "København",
-      "country": "denmark",
-      "x": 7850.504,
-      "z": -28156.82,
-      "radius_m": 1143.3,
-      "width_m": 2286.6,
-      "height_m": 1417.8,
-      "source": "dlc_north.scs"
-    },
-    {
-      "token": "lile_rousse",
-      "name": "L'Île-Rousse",
-      "country": "france",
-      "x": -8914.711,
-      "z": 44656.324,
-      "radius_m": 500,
-      "width_m": 500,
-      "height_m": 800,
-      "source": "dlc_fr.scs"
-    },
-    {
-      "token": "larochelle",
-      "name": "La Rochelle",
-      "country": "france",
-      "x": -46112.906,
-      "z": 20511.383,
-      "radius_m": 750,
-      "width_m": 1500,
-      "height_m": 900,
-      "source": "dlc_fr.scs"
-    },
-    {
       "token": "lacq",
       "name": "Lacq",
       "country": "france",
@@ -1687,6 +2017,17 @@
       "source": "dlc_balt.scs"
     },
     {
+      "token": "lamia",
+      "name": "Λαμία",
+      "country": "greece",
+      "x": 49889.746,
+      "z": 65463.098,
+      "radius_m": 647.8,
+      "width_m": 1295.6,
+      "height_m": 927.6,
+      "source": "dlc_greece.scs"
+    },
+    {
       "token": "lappeenranta",
       "name": "Lappeenranta",
       "country": "finland",
@@ -1698,6 +2039,39 @@
       "source": "base_map.scs"
     },
     {
+      "token": "larissa",
+      "name": "Λάρισα",
+      "country": "greece",
+      "x": 50113.598,
+      "z": 62105.742,
+      "radius_m": 861.7,
+      "width_m": 1600,
+      "height_m": 1723.5,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "larochelle",
+      "name": "La Rochelle",
+      "country": "france",
+      "x": -46112.906,
+      "z": 20511.383,
+      "radius_m": 750,
+      "width_m": 1500,
+      "height_m": 900,
+      "source": "dlc_fr.scs"
+    },
+    {
+      "token": "laurent",
+      "name": "Saint-Laurent",
+      "country": "france",
+      "x": -35649.625,
+      "z": 13684.219,
+      "radius_m": 500,
+      "width_m": 500,
+      "height_m": 900,
+      "source": "dlc_fr.scs"
+    },
+    {
       "token": "lehavre",
       "name": "Le Havre",
       "country": "france",
@@ -1706,17 +2080,6 @@
       "radius_m": 1150,
       "width_m": 2300,
       "height_m": 1300,
-      "source": "dlc_fr.scs"
-    },
-    {
-      "token": "lemans",
-      "name": "Le Mans",
-      "country": "france",
-      "x": -39749.738,
-      "z": 9698.434,
-      "radius_m": 500,
-      "width_m": 1000,
-      "height_m": 1000,
       "source": "dlc_fr.scs"
     },
     {
@@ -1731,6 +2094,17 @@
       "source": "base_map.scs"
     },
     {
+      "token": "lemans",
+      "name": "Le Mans",
+      "country": "france",
+      "x": -39749.738,
+      "z": 9698.434,
+      "radius_m": 500,
+      "width_m": 1000,
+      "height_m": 1000,
+      "source": "dlc_fr.scs"
+    },
+    {
       "token": "leon",
       "name": "León",
       "country": "spain",
@@ -1742,6 +2116,17 @@
       "source": "dlc_iberia.scs"
     },
     {
+      "token": "liege",
+      "name": "Liège",
+      "country": "belgium",
+      "x": -17144.406,
+      "z": -864.066,
+      "radius_m": 551.5,
+      "width_m": 1103,
+      "height_m": 774.3,
+      "source": "base_map.scs"
+    },
+    {
       "token": "liepaja",
       "name": "Liepāja",
       "country": "latvia",
@@ -1751,6 +2136,17 @@
       "width_m": 2250,
       "height_m": 1650,
       "source": "dlc_balt.scs"
+    },
+    {
+      "token": "lile_rousse",
+      "name": "L'Île-Rousse",
+      "country": "france",
+      "x": -8914.711,
+      "z": 44656.324,
+      "radius_m": 500,
+      "width_m": 500,
+      "height_m": 800,
+      "source": "dlc_fr.scs"
     },
     {
       "token": "lille",
@@ -1841,17 +2237,6 @@
       "source": "dlc_it.scs"
     },
     {
-      "token": "liege",
-      "name": "Liège",
-      "country": "belgium",
-      "x": -17144.406,
-      "z": -864.066,
-      "radius_m": 551.5,
-      "width_m": 1103,
-      "height_m": 774.3,
-      "source": "base_map.scs"
-    },
-    {
       "token": "ljubljana",
       "name": "Ljubljana",
       "country": "slovenia",
@@ -1872,6 +2257,17 @@
       "width_m": 650,
       "height_m": 350,
       "source": "dlc_iberia.scs"
+    },
+    {
+      "token": "lodz",
+      "name": "Łódź",
+      "country": "poland",
+      "x": 32014.453,
+      "z": -6163.918,
+      "radius_m": 750,
+      "width_m": 1500,
+      "height_m": 1000,
+      "source": "dlc_east.scs"
     },
     {
       "token": "london",
@@ -1905,6 +2301,17 @@
       "width_m": 1000,
       "height_m": 1000,
       "source": "dlc_east.scs"
+    },
+    {
+      "token": "luga",
+      "name": "Луга",
+      "country": "russia",
+      "x": 60046.453,
+      "z": -50065.168,
+      "radius_m": 700,
+      "width_m": 1400,
+      "height_m": 1200,
+      "source": "base_map.scs"
     },
     {
       "token": "lulea",
@@ -1960,6 +2367,17 @@
       "width_m": 1126.3,
       "height_m": 1140.9,
       "source": "base_map.scs"
+    },
+    {
+      "token": "malaga",
+      "name": "Málaga",
+      "country": "spain",
+      "x": -73044.188,
+      "z": 68810,
+      "radius_m": 1250,
+      "width_m": 2500,
+      "height_m": 1200,
+      "source": "dlc_iberia.scs"
     },
     {
       "token": "malmo",
@@ -2094,6 +2512,17 @@
       "source": "base_map.scs"
     },
     {
+      "token": "mitilini",
+      "name": "Μυτιλήνη",
+      "country": "greece",
+      "x": 67458.578,
+      "z": 61950.676,
+      "radius_m": 2048.9,
+      "width_m": 1151.5,
+      "height_m": 4097.9,
+      "source": "dlc_greece.scs"
+    },
+    {
       "token": "mo_i_rana",
       "name": "Mo i Rana",
       "country": "norway",
@@ -2116,26 +2545,15 @@
       "source": "dlc_fr.scs"
     },
     {
-      "token": "murcia",
-      "name": "Murcia",
-      "country": "spain",
-      "x": -56251.719,
-      "z": 65082.773,
-      "radius_m": 500,
-      "width_m": 500,
-      "height_m": 900,
-      "source": "dlc_iberia.scs"
-    },
-    {
-      "token": "malaga",
-      "name": "Málaga",
-      "country": "spain",
-      "x": -73044.188,
-      "z": 68810,
-      "radius_m": 1250,
-      "width_m": 2500,
-      "height_m": 1200,
-      "source": "dlc_iberia.scs"
+      "token": "mostar",
+      "name": "Мостар",
+      "country": "bosnia",
+      "x": 28483.785,
+      "z": 40985.777,
+      "radius_m": 708.1,
+      "width_m": 1416.3,
+      "height_m": 964,
+      "source": "dlc_balkan_w.scs"
     },
     {
       "token": "munchen",
@@ -2147,6 +2565,17 @@
       "width_m": 2565,
       "height_m": 2393,
       "source": "base_map.scs"
+    },
+    {
+      "token": "murcia",
+      "name": "Murcia",
+      "country": "spain",
+      "x": -56251.719,
+      "z": 65082.773,
+      "radius_m": 500,
+      "width_m": 500,
+      "height_m": 900,
+      "source": "dlc_iberia.scs"
     },
     {
       "token": "naantali",
@@ -2237,6 +2666,39 @@
       "source": "dlc_fr.scs"
     },
     {
+      "token": "niksic",
+      "name": "Никшић",
+      "country": "montenegro",
+      "x": 33588.23,
+      "z": 43318.984,
+      "radius_m": 683.9,
+      "width_m": 1367.8,
+      "height_m": 1039.3,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
+      "token": "nis",
+      "name": "Ниш",
+      "country": "serbia",
+      "x": 46230.109,
+      "z": 40325.754,
+      "radius_m": 522.4,
+      "width_m": 1044.7,
+      "height_m": 658.3,
+      "source": "base_map.scs"
+    },
+    {
+      "token": "novi_sad",
+      "name": "Нови Сад",
+      "country": "serbia",
+      "x": 36108.227,
+      "z": 29982.012,
+      "radius_m": 704,
+      "width_m": 1408,
+      "height_m": 907.5,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
       "token": "novo_mesto",
       "name": "Novo Mesto",
       "country": "slovenia",
@@ -2248,17 +2710,6 @@
       "source": "dlc_balkan_w.scs"
     },
     {
-      "token": "nynashamn",
-      "name": "Nynäshamn",
-      "country": "sweden",
-      "x": 25031.98,
-      "z": -46174.453,
-      "radius_m": 500,
-      "width_m": 600,
-      "height_m": 949.3,
-      "source": "dlc_north.scs"
-    },
-    {
       "token": "nurnberg",
       "name": "Nürnberg",
       "country": "germany",
@@ -2268,6 +2719,17 @@
       "width_m": 1991.3,
       "height_m": 2164.8,
       "source": "base_map.scs"
+    },
+    {
+      "token": "nynashamn",
+      "name": "Nynäshamn",
+      "country": "sweden",
+      "x": 25031.98,
+      "z": -46174.453,
+      "radius_m": 500,
+      "width_m": 600,
+      "height_m": 949.3,
+      "source": "dlc_north.scs"
     },
     {
       "token": "o_barco",
@@ -2290,6 +2752,17 @@
       "width_m": 683.8,
       "height_m": 637.7,
       "source": "dlc_north.scs"
+    },
+    {
+      "token": "olafsvik",
+      "name": "Ólafsvík",
+      "country": "iceland",
+      "x": -75841.273,
+      "z": -105601.438,
+      "radius_m": 528.5,
+      "width_m": 1057,
+      "height_m": 624.1,
+      "source": "dlc_iceland.scs"
     },
     {
       "token": "olbia",
@@ -2336,6 +2809,28 @@
       "source": "dlc_east.scs"
     },
     {
+      "token": "orebro",
+      "name": "Örebro",
+      "country": "sweden",
+      "x": 17087.832,
+      "z": -48394.719,
+      "radius_m": 500,
+      "width_m": 1000,
+      "height_m": 1000,
+      "source": "dlc_north.scs"
+    },
+    {
+      "token": "ornskoldsvik",
+      "name": "Örnsköldsvik",
+      "country": "sweden",
+      "x": 25702.102,
+      "z": -70725.984,
+      "radius_m": 1333.1,
+      "width_m": 2666.3,
+      "height_m": 2227.5,
+      "source": "dlc_polar.scs"
+    },
+    {
       "token": "osijek",
       "name": "Osijek",
       "country": "croatia",
@@ -2367,6 +2862,17 @@
       "width_m": 1211.9,
       "height_m": 1136.7,
       "source": "base_map.scs"
+    },
+    {
+      "token": "ostersund",
+      "name": "Östersund",
+      "country": "sweden",
+      "x": 15249.59,
+      "z": -70198.203,
+      "radius_m": 1169.5,
+      "width_m": 2339,
+      "height_m": 955.9,
+      "source": "dlc_polar.scs"
     },
     {
       "token": "ostrava",
@@ -2468,6 +2974,61 @@
       "source": "dlc_it.scs"
     },
     {
+      "token": "parnu",
+      "name": "Pärnu",
+      "country": "estonia",
+      "x": 44626.77,
+      "z": -45257.703,
+      "radius_m": 550,
+      "width_m": 1100,
+      "height_m": 1000,
+      "source": "dlc_balt.scs"
+    },
+    {
+      "token": "patras",
+      "name": "Πάτρα",
+      "country": "greece",
+      "x": 46684.695,
+      "z": 70994.328,
+      "radius_m": 806.5,
+      "width_m": 1612.9,
+      "height_m": 1102.2,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "patreksfjord",
+      "name": "Patreksfjörður",
+      "country": "iceland",
+      "x": -75708.703,
+      "z": -110680.453,
+      "radius_m": 641.2,
+      "width_m": 1282.4,
+      "height_m": 761.9,
+      "source": "dlc_iceland.scs"
+    },
+    {
+      "token": "pecs",
+      "name": "Pécs",
+      "country": "Hungary",
+      "x": 29039.93,
+      "z": 26291.648,
+      "radius_m": 600,
+      "width_m": 1200,
+      "height_m": 700,
+      "source": "dlc_east.scs"
+    },
+    {
+      "token": "pernik",
+      "name": "Перник",
+      "country": "bulgaria",
+      "x": 48398.246,
+      "z": 45212.953,
+      "radius_m": 550,
+      "width_m": 1100,
+      "height_m": 1000,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
       "token": "pescara",
       "name": "Pescara",
       "country": "italy",
@@ -2477,6 +3038,28 @@
       "width_m": 1000,
       "height_m": 1000,
       "source": "dlc_it.scs"
+    },
+    {
+      "token": "petersburg",
+      "name": "Санкт-Петербург",
+      "country": "russia",
+      "x": 60844.633,
+      "z": -56794.68,
+      "radius_m": 500,
+      "width_m": 1000,
+      "height_m": 600,
+      "source": "base_map.scs"
+    },
+    {
+      "token": "pirdop",
+      "name": "Пирдоп",
+      "country": "bulgaria",
+      "x": 55937.863,
+      "z": 42141.102,
+      "radius_m": 500,
+      "width_m": 500,
+      "height_m": 200,
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "pitesti",
@@ -2490,6 +3073,28 @@
       "source": "dlc_balkan_e.scs"
     },
     {
+      "token": "pleven",
+      "name": "Плевен",
+      "country": "bulgaria",
+      "x": 57594.582,
+      "z": 37437.551,
+      "radius_m": 750,
+      "width_m": 1500,
+      "height_m": 800,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
+      "token": "plovdiv",
+      "name": "Пловдив",
+      "country": "bulgaria",
+      "x": 58234.793,
+      "z": 46149.418,
+      "radius_m": 1250,
+      "width_m": 2500,
+      "height_m": 2400,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
       "token": "plymouth",
       "name": "Plymouth",
       "country": "uk",
@@ -2499,6 +3104,17 @@
       "width_m": 1050,
       "height_m": 1200,
       "source": "base_map.scs"
+    },
+    {
+      "token": "podgorica",
+      "name": "Подгорица",
+      "country": "montenegro",
+      "x": 34326.113,
+      "z": 45508.539,
+      "radius_m": 924.1,
+      "width_m": 1848.2,
+      "height_m": 1830.5,
+      "source": "dlc_balkan_w.scs"
     },
     {
       "token": "ponte_de_sor",
@@ -2589,6 +3205,17 @@
       "source": "dlc_balkan_w.scs"
     },
     {
+      "token": "pskov",
+      "name": "Псков",
+      "country": "russia",
+      "x": 56968.324,
+      "z": -44022.367,
+      "radius_m": 1100,
+      "width_m": 2200,
+      "height_m": 1600,
+      "source": "base_map.scs"
+    },
+    {
       "token": "puertollano",
       "name": "Puertollano",
       "country": "spain",
@@ -2598,28 +3225,6 @@
       "width_m": 500,
       "height_m": 554.3,
       "source": "dlc_iberia.scs"
-    },
-    {
-      "token": "parnu",
-      "name": "Pärnu",
-      "country": "estonia",
-      "x": 44626.77,
-      "z": -45257.703,
-      "radius_m": 550,
-      "width_m": 1100,
-      "height_m": 1000,
-      "source": "dlc_balt.scs"
-    },
-    {
-      "token": "pecs",
-      "name": "Pécs",
-      "country": "Hungary",
-      "x": 29039.93,
-      "z": 26291.648,
-      "radius_m": 600,
-      "width_m": 1200,
-      "height_m": 700,
-      "source": "dlc_east.scs"
     },
     {
       "token": "reims",
@@ -2653,6 +3258,50 @@
       "width_m": 1800,
       "height_m": 1200,
       "source": "base_map.scs"
+    },
+    {
+      "token": "reykjavik",
+      "name": "Reykjavík",
+      "country": "iceland",
+      "x": -73021.5,
+      "z": -98952.617,
+      "radius_m": 907,
+      "width_m": 1463.6,
+      "height_m": 1813.9,
+      "source": "dlc_iceland.scs"
+    },
+    {
+      "token": "rezekne",
+      "name": "Rēzekne",
+      "country": "latvia",
+      "x": 55386.445,
+      "z": -35648.707,
+      "radius_m": 500,
+      "width_m": 600,
+      "height_m": 600,
+      "source": "dlc_balt.scs"
+    },
+    {
+      "token": "rhodes",
+      "name": "Ρόδος",
+      "country": "greece",
+      "x": 77441.656,
+      "z": 76518.797,
+      "radius_m": 753.9,
+      "width_m": 1000,
+      "height_m": 1507.8,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "riga",
+      "name": "Rīga",
+      "country": "latvia",
+      "x": 44678,
+      "z": -37109.684,
+      "radius_m": 875,
+      "width_m": 1700,
+      "height_m": 1750,
+      "source": "dlc_balt.scs"
     },
     {
       "token": "rijeka",
@@ -2721,48 +3370,15 @@
       "source": "dlc_polar.scs"
     },
     {
-      "token": "rezekne",
-      "name": "Rēzekne",
-      "country": "latvia",
-      "x": 55386.445,
-      "z": -35648.707,
+      "token": "ruse",
+      "name": "Русе",
+      "country": "bulgaria",
+      "x": 61453.996,
+      "z": 35049.758,
       "radius_m": 500,
-      "width_m": 600,
-      "height_m": 600,
-      "source": "dlc_balt.scs"
-    },
-    {
-      "token": "riga",
-      "name": "Rīga",
-      "country": "latvia",
-      "x": 44678,
-      "z": -37109.684,
-      "radius_m": 875,
-      "width_m": 1700,
-      "height_m": 1750,
-      "source": "dlc_balt.scs"
-    },
-    {
-      "token": "alban",
-      "name": "Saint-Alban-du-Rhône",
-      "country": "france",
-      "x": -25953.586,
-      "z": 28966.344,
-      "radius_m": 500,
-      "width_m": 500,
-      "height_m": 500,
-      "source": "dlc_fr.scs"
-    },
-    {
-      "token": "laurent",
-      "name": "Saint-Laurent",
-      "country": "france",
-      "x": -35649.625,
-      "z": 13684.219,
-      "radius_m": 500,
-      "width_m": 500,
+      "width_m": 1000,
       "height_m": 900,
-      "source": "dlc_fr.scs"
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "salamanca",
@@ -2787,6 +3403,17 @@
       "source": "base_map.scs"
     },
     {
+      "token": "sangiovanni",
+      "name": "Villa San Giovanni",
+      "country": "italy",
+      "x": 19265.828,
+      "z": 70669.164,
+      "radius_m": 500,
+      "width_m": 490,
+      "height_m": 710,
+      "source": "dlc_it.scs"
+    },
+    {
       "token": "santander",
       "name": "Santander",
       "country": "spain",
@@ -2798,6 +3425,17 @@
       "source": "dlc_iberia.scs"
     },
     {
+      "token": "sarajevo",
+      "name": "Сарајево",
+      "country": "bosnia",
+      "x": 30802.457,
+      "z": 38326.238,
+      "radius_m": 875.1,
+      "width_m": 1750.1,
+      "height_m": 1594.3,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
       "token": "sassari",
       "name": "Sassari",
       "country": "italy",
@@ -2807,6 +3445,17 @@
       "width_m": 700,
       "height_m": 700,
       "source": "base_map.scs"
+    },
+    {
+      "token": "selfoss",
+      "name": "Selfoss",
+      "country": "iceland",
+      "x": -70767,
+      "z": -96442.562,
+      "radius_m": 575.3,
+      "width_m": 804.1,
+      "height_m": 1150.5,
+      "source": "dlc_iceland.scs"
     },
     {
       "token": "setubal",
@@ -2842,6 +3491,17 @@
       "source": "base_map.scs"
     },
     {
+      "token": "siauliai",
+      "name": "Šiauliai",
+      "country": "lithuania",
+      "x": 43188.758,
+      "z": -30523.816,
+      "radius_m": 850,
+      "width_m": 1250,
+      "height_m": 1700,
+      "source": "dlc_balt.scs"
+    },
+    {
       "token": "sines",
       "name": "Sines",
       "country": "portugal",
@@ -2864,6 +3524,39 @@
       "source": "dlc_polar.scs"
     },
     {
+      "token": "skopje",
+      "name": "Скопје",
+      "country": "macedonia",
+      "x": 43657.363,
+      "z": 48210.5,
+      "radius_m": 943.2,
+      "width_m": 1886.4,
+      "height_m": 1730.3,
+      "source": "dlc_balkan_w.scs"
+    },
+    {
+      "token": "sodertalje",
+      "name": "Södertälje",
+      "country": "sweden",
+      "x": 23525.195,
+      "z": -46339.875,
+      "radius_m": 500,
+      "width_m": 400,
+      "height_m": 400,
+      "source": "dlc_north.scs"
+    },
+    {
+      "token": "sofia",
+      "name": "София",
+      "country": "bulgaria",
+      "x": 51154.785,
+      "z": 42470.645,
+      "radius_m": 750,
+      "width_m": 1500,
+      "height_m": 950,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
       "token": "soria",
       "name": "Soria",
       "country": "spain",
@@ -2873,6 +3566,17 @@
       "width_m": 861.7,
       "height_m": 850,
       "source": "dlc_iberia.scs"
+    },
+    {
+      "token": "sosnovy_bor",
+      "name": "Сосновый Бор",
+      "country": "russia",
+      "x": 54949.145,
+      "z": -54534.492,
+      "radius_m": 500,
+      "width_m": 500,
+      "height_m": 500,
+      "source": "dlc_balt.scs"
     },
     {
       "token": "southampton",
@@ -3018,17 +3722,6 @@
       "source": "base_map.scs"
     },
     {
-      "token": "sodertalje",
-      "name": "Södertälje",
-      "country": "sweden",
-      "x": 23525.195,
-      "z": -46339.875,
-      "radius_m": 500,
-      "width_m": 400,
-      "height_m": 400,
-      "source": "dlc_north.scs"
-    },
-    {
       "token": "tallinn",
       "name": "Tallinn",
       "country": "estonia",
@@ -3060,6 +3753,17 @@
       "width_m": 1000,
       "height_m": 500,
       "source": "dlc_it.scs"
+    },
+    {
+      "token": "targu_mures",
+      "name": "Târgu Mureș",
+      "country": "romania",
+      "x": 53959.68,
+      "z": 20137.199,
+      "radius_m": 1250,
+      "width_m": 2500,
+      "height_m": 1800,
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "tarragona",
@@ -3115,6 +3819,28 @@
       "width_m": 500,
       "height_m": 500,
       "source": "dlc_iberia.scs"
+    },
+    {
+      "token": "thessaloniki",
+      "name": "Θεσσαλονίκη",
+      "country": "greece",
+      "x": 51623.75,
+      "z": 55911.152,
+      "radius_m": 967.8,
+      "width_m": 1831.4,
+      "height_m": 1935.6,
+      "source": "dlc_greece.scs"
+    },
+    {
+      "token": "thorshofn",
+      "name": "Þórshöfn",
+      "country": "iceland",
+      "x": -52888.59,
+      "z": -104190.297,
+      "radius_m": 488.9,
+      "width_m": 844,
+      "height_m": 977.8,
+      "source": "dlc_iceland.scs"
     },
     {
       "token": "timisoara",
@@ -3205,6 +3931,17 @@
       "source": "base_map.scs"
     },
     {
+      "token": "trikala",
+      "name": "Τρίκαλα",
+      "country": "greece",
+      "x": 46869.996,
+      "z": 62392.926,
+      "radius_m": 662.1,
+      "width_m": 1324.3,
+      "height_m": 821.8,
+      "source": "dlc_greece.scs"
+    },
+    {
       "token": "tromso",
       "name": "Tromsø",
       "country": "norway",
@@ -3238,15 +3975,15 @@
       "source": "dlc_balt.scs"
     },
     {
-      "token": "targu_mures",
-      "name": "Târgu Mureș",
-      "country": "romania",
-      "x": 53959.68,
-      "z": 20137.199,
-      "radius_m": 1250,
-      "width_m": 2500,
-      "height_m": 1800,
-      "source": "dlc_balkan_e.scs"
+      "token": "tuzla",
+      "name": "Тузла",
+      "country": "bosnia",
+      "x": 32062.652,
+      "z": 33967.559,
+      "radius_m": 651.9,
+      "width_m": 1303.8,
+      "height_m": 728.1,
+      "source": "dlc_balkan_w.scs"
     },
     {
       "token": "umea",
@@ -3304,6 +4041,17 @@
       "source": "dlc_polar.scs"
     },
     {
+      "token": "valencia",
+      "name": "València",
+      "country": "spain",
+      "x": -51533.137,
+      "z": 57437.258,
+      "radius_m": 900,
+      "width_m": 1800,
+      "height_m": 1800,
+      "source": "dlc_iberia.scs"
+    },
+    {
       "token": "valladolid",
       "name": "Valladolid",
       "country": "spain",
@@ -3326,17 +4074,6 @@
       "source": "dlc_balt.scs"
     },
     {
-      "token": "valencia",
-      "name": "València",
-      "country": "spain",
-      "x": -51533.137,
-      "z": 57437.258,
-      "radius_m": 900,
-      "width_m": 1800,
-      "height_m": 1800,
-      "source": "dlc_iberia.scs"
-    },
-    {
       "token": "vandellos",
       "name": "Vandellòs",
       "country": "spain",
@@ -3346,6 +4083,50 @@
       "width_m": 300,
       "height_m": 500,
       "source": "dlc_iberia.scs"
+    },
+    {
+      "token": "varna",
+      "name": "Варна",
+      "country": "bulgaria",
+      "x": 70093.422,
+      "z": 36442.23,
+      "radius_m": 1000,
+      "width_m": 1683.2,
+      "height_m": 2000,
+      "source": "dlc_balkan_e.scs"
+    },
+    {
+      "token": "vasteraas",
+      "name": "Västerås",
+      "country": "sweden",
+      "x": 20983.902,
+      "z": -50488.309,
+      "radius_m": 500,
+      "width_m": 800,
+      "height_m": 447,
+      "source": "dlc_north.scs"
+    },
+    {
+      "token": "vaxjo",
+      "name": "Växjö",
+      "country": "sweden",
+      "x": 15965.605,
+      "z": -34790.172,
+      "radius_m": 625,
+      "width_m": 1250,
+      "height_m": 700,
+      "source": "dlc_north.scs"
+    },
+    {
+      "token": "veli_tarnovo",
+      "name": "Велико Търново",
+      "country": "bulgaria",
+      "x": 60763.383,
+      "z": 38839.453,
+      "radius_m": 675,
+      "width_m": 600,
+      "height_m": 1350,
+      "source": "dlc_balkan_e.scs"
     },
     {
       "token": "venezia",
@@ -3392,6 +4173,17 @@
       "source": "dlc_iberia.scs"
     },
     {
+      "token": "vik",
+      "name": "Vík í Mýrdal",
+      "country": "iceland",
+      "x": -68578.359,
+      "z": -92508.047,
+      "radius_m": 221.1,
+      "width_m": 301.5,
+      "height_m": 442.1,
+      "source": "dlc_iceland.scs"
+    },
+    {
       "token": "villarreal",
       "name": "Vila-real",
       "country": "spain",
@@ -3401,17 +4193,6 @@
       "width_m": 500,
       "height_m": 800,
       "source": "dlc_iberia.scs"
-    },
-    {
-      "token": "sangiovanni",
-      "name": "Villa San Giovanni",
-      "country": "italy",
-      "x": 19265.828,
-      "z": 70669.164,
-      "radius_m": 500,
-      "width_m": 490,
-      "height_m": 710,
-      "source": "dlc_it.scs"
     },
     {
       "token": "vilnius",
@@ -3447,26 +4228,15 @@
       "source": "base_map.scs"
     },
     {
-      "token": "vasteraas",
-      "name": "Västerås",
-      "country": "sweden",
-      "x": 20983.902,
-      "z": -50488.309,
+      "token": "vyborg",
+      "name": "Выборг",
+      "country": "russia",
+      "x": 54465.266,
+      "z": -60241.809,
       "radius_m": 500,
-      "width_m": 800,
-      "height_m": 447,
-      "source": "dlc_north.scs"
-    },
-    {
-      "token": "vaxjo",
-      "name": "Växjö",
-      "country": "sweden",
-      "x": 15965.605,
-      "z": -34790.172,
-      "radius_m": 625,
-      "width_m": 1250,
-      "height_m": 700,
-      "source": "dlc_north.scs"
+      "width_m": 1000,
+      "height_m": 800,
+      "source": "base_map.scs"
     },
     {
       "token": "warszawa",
@@ -3557,369 +4327,6 @@
       "source": "dlc_iberia.scs"
     },
     {
-      "token": "zurich",
-      "name": "Zürich",
-      "country": "switzerland",
-      "x": -8744.934,
-      "z": 17623.09,
-      "radius_m": 831.5,
-      "width_m": 1269.1,
-      "height_m": 1663,
-      "source": "base_map.scs"
-    },
-    {
-      "token": "alesund",
-      "name": "Ålesund",
-      "country": "norway",
-      "x": -7676.777,
-      "z": -67180.297,
-      "radius_m": 1304.8,
-      "width_m": 2609.6,
-      "height_m": 1001.4,
-      "source": "dlc_polar.scs"
-    },
-    {
-      "token": "evora",
-      "name": "Évora",
-      "country": "portugal",
-      "x": -86917.195,
-      "z": 54569.414,
-      "radius_m": 525,
-      "width_m": 1050,
-      "height_m": 1050,
-      "source": "dlc_iberia.scs"
-    },
-    {
-      "token": "orebro",
-      "name": "Örebro",
-      "country": "sweden",
-      "x": 17087.832,
-      "z": -48394.719,
-      "radius_m": 500,
-      "width_m": 1000,
-      "height_m": 1000,
-      "source": "dlc_north.scs"
-    },
-    {
-      "token": "ornskoldsvik",
-      "name": "Örnsköldsvik",
-      "country": "sweden",
-      "x": 25702.102,
-      "z": -70725.984,
-      "radius_m": 1333.1,
-      "width_m": 2666.3,
-      "height_m": 2227.5,
-      "source": "dlc_polar.scs"
-    },
-    {
-      "token": "ostersund",
-      "name": "Östersund",
-      "country": "sweden",
-      "x": 15249.59,
-      "z": -70198.203,
-      "radius_m": 1169.5,
-      "width_m": 2339,
-      "height_m": 955.9,
-      "source": "dlc_polar.scs"
-    },
-    {
-      "token": "istanbul",
-      "name": "İstanbul",
-      "country": "turkey",
-      "x": 75753.5,
-      "z": 47623.953,
-      "radius_m": 2100,
-      "width_m": 4200,
-      "height_m": 4000,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "lodz",
-      "name": "Łódź",
-      "country": "poland",
-      "x": 32014.453,
-      "z": -6163.918,
-      "radius_m": 750,
-      "width_m": 1500,
-      "height_m": 1000,
-      "source": "dlc_east.scs"
-    },
-    {
-      "token": "siauliai",
-      "name": "Šiauliai",
-      "country": "lithuania",
-      "x": 43188.758,
-      "z": -30523.816,
-      "radius_m": 850,
-      "width_m": 1250,
-      "height_m": 1700,
-      "source": "dlc_balt.scs"
-    },
-    {
-      "token": "athens",
-      "name": "Αθήνα",
-      "country": "greece",
-      "x": 56730.625,
-      "z": 69973.641,
-      "radius_m": 1580.4,
-      "width_m": 2602.3,
-      "height_m": 3160.8,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "argostoli",
-      "name": "Αργοστόλι",
-      "country": "greece",
-      "x": 41635.23,
-      "z": 71501.188,
-      "radius_m": 500,
-      "width_m": 824.6,
-      "height_m": 527.2,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "heraklion",
-      "name": "Ηράκλειο",
-      "country": "greece",
-      "x": 66307.047,
-      "z": 85679.656,
-      "radius_m": 1046.1,
-      "width_m": 1004.3,
-      "height_m": 2092.2,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "thessaloniki",
-      "name": "Θεσσαλονίκη",
-      "country": "greece",
-      "x": 51623.75,
-      "z": 55911.152,
-      "radius_m": 967.8,
-      "width_m": 1831.4,
-      "height_m": 1935.6,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "ioannina",
-      "name": "Ιωάννινα",
-      "country": "greece",
-      "x": 42243.945,
-      "z": 61480.391,
-      "radius_m": 1002.6,
-      "width_m": 1109.1,
-      "height_m": 2005.1,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "kavala",
-      "name": "Καβάλα",
-      "country": "greece",
-      "x": 57735.344,
-      "z": 52340.832,
-      "radius_m": 782.1,
-      "width_m": 1564.2,
-      "height_m": 1428,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "kalamata",
-      "name": "Καλαμάτα",
-      "country": "greece",
-      "x": 50786.137,
-      "z": 77044.859,
-      "radius_m": 965.9,
-      "width_m": 1931.7,
-      "height_m": 1449.1,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "larissa",
-      "name": "Λάρισα",
-      "country": "greece",
-      "x": 50113.598,
-      "z": 62105.742,
-      "radius_m": 861.7,
-      "width_m": 1600,
-      "height_m": 1723.5,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "lamia",
-      "name": "Λαμία",
-      "country": "greece",
-      "x": 49889.746,
-      "z": 65463.098,
-      "radius_m": 647.8,
-      "width_m": 1295.6,
-      "height_m": 927.6,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "mitilini",
-      "name": "Μυτιλήνη",
-      "country": "greece",
-      "x": 67458.578,
-      "z": 61950.676,
-      "radius_m": 2048.9,
-      "width_m": 1151.5,
-      "height_m": 4097.9,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "patras",
-      "name": "Πάτρα",
-      "country": "greece",
-      "x": 46684.695,
-      "z": 70994.328,
-      "radius_m": 806.5,
-      "width_m": 1612.9,
-      "height_m": 1102.2,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "rhodes",
-      "name": "Ρόδος",
-      "country": "greece",
-      "x": 77441.656,
-      "z": 76518.797,
-      "radius_m": 753.9,
-      "width_m": 1000,
-      "height_m": 1507.8,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "trikala",
-      "name": "Τρίκαλα",
-      "country": "greece",
-      "x": 46869.996,
-      "z": 62392.926,
-      "radius_m": 662.1,
-      "width_m": 1324.3,
-      "height_m": 821.8,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "chios",
-      "name": "Χίος",
-      "country": "greece",
-      "x": 66300.016,
-      "z": 66254.328,
-      "radius_m": 709.8,
-      "width_m": 734.2,
-      "height_m": 1419.5,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "chania",
-      "name": "Χανιά",
-      "country": "greece",
-      "x": 58022.73,
-      "z": 84913.609,
-      "radius_m": 839.8,
-      "width_m": 1679.7,
-      "height_m": 830.9,
-      "source": "dlc_greece.scs"
-    },
-    {
-      "token": "banja_luka",
-      "name": "Бања Лука",
-      "country": "bosnia",
-      "x": 26087.238,
-      "z": 33213.336,
-      "radius_m": 845.1,
-      "width_m": 1690.1,
-      "height_m": 1555.2,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "beograd",
-      "name": "Београд",
-      "country": "serbia",
-      "x": 39346.898,
-      "z": 32055.289,
-      "radius_m": 849,
-      "width_m": 1698,
-      "height_m": 1243.9,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "bijelo_polje",
-      "name": "Бијело Поље",
-      "country": "montenegro",
-      "x": 36468.273,
-      "z": 42021.973,
-      "radius_m": 500,
-      "width_m": 789.1,
-      "height_m": 600,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "bitola",
-      "name": "Битола",
-      "country": "macedonia",
-      "x": 45069.074,
-      "z": 52764.633,
-      "radius_m": 500.1,
-      "width_m": 1000.3,
-      "height_m": 800,
-      "source": "base_map.scs"
-    },
-    {
-      "token": "bihac",
-      "name": "Бихаћ",
-      "country": "bosnia",
-      "x": 21009.559,
-      "z": 32916.129,
-      "radius_m": 809,
-      "width_m": 1618,
-      "height_m": 1134.2,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "burgas",
-      "name": "Бургас",
-      "country": "bulgaria",
-      "x": 68297.172,
-      "z": 40860.668,
-      "radius_m": 1500,
-      "width_m": 3000,
-      "height_m": 2000,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "varna",
-      "name": "Варна",
-      "country": "bulgaria",
-      "x": 70093.422,
-      "z": 36442.23,
-      "radius_m": 1000,
-      "width_m": 1683.2,
-      "height_m": 2000,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "veli_tarnovo",
-      "name": "Велико Търново",
-      "country": "bulgaria",
-      "x": 60763.383,
-      "z": 38839.453,
-      "radius_m": 675,
-      "width_m": 600,
-      "height_m": 1350,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "vyborg",
-      "name": "Выборг",
-      "country": "russia",
-      "x": 54465.266,
-      "z": -60241.809,
-      "radius_m": 500,
-      "width_m": 1000,
-      "height_m": 800,
-      "source": "base_map.scs"
-    },
-    {
       "token": "zenica",
       "name": "Зеница",
       "country": "bosnia",
@@ -3931,257 +4338,15 @@
       "source": "dlc_balkan_w.scs"
     },
     {
-      "token": "kaliningrad",
-      "name": "Калининград",
-      "country": "russia",
-      "x": 33466.656,
-      "z": -23003.977,
-      "radius_m": 700,
-      "width_m": 1400,
-      "height_m": 1000,
-      "source": "dlc_balt.scs"
-    },
-    {
-      "token": "karakaj",
-      "name": "Каракај",
-      "country": "bosnia",
-      "x": 34239.141,
-      "z": 33679.965,
-      "radius_m": 500,
-      "width_m": 877.8,
-      "height_m": 951.3,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "karlovo",
-      "name": "Карлово",
-      "country": "bulgaria",
-      "x": 58056.387,
-      "z": 42037.73,
-      "radius_m": 550,
-      "width_m": 1100,
-      "height_m": 800,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "kozloduy",
-      "name": "Козлодуй",
-      "country": "bulgaria",
-      "x": 52658.152,
-      "z": 36227.293,
-      "radius_m": 500,
-      "width_m": 300,
-      "height_m": 300,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "kragujevac",
-      "name": "Крагујевац",
-      "country": "serbia",
-      "x": 40681.152,
-      "z": 36662.633,
-      "radius_m": 800,
-      "width_m": 1600,
-      "height_m": 1300,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "luga",
-      "name": "Луга",
-      "country": "russia",
-      "x": 60046.453,
-      "z": -50065.168,
-      "radius_m": 700,
-      "width_m": 1400,
-      "height_m": 1200,
+      "token": "zurich",
+      "name": "Zürich",
+      "country": "switzerland",
+      "x": -8744.934,
+      "z": 17623.09,
+      "radius_m": 831.5,
+      "width_m": 1269.1,
+      "height_m": 1663,
       "source": "base_map.scs"
-    },
-    {
-      "token": "mostar",
-      "name": "Мостар",
-      "country": "bosnia",
-      "x": 28483.785,
-      "z": 40985.777,
-      "radius_m": 708.1,
-      "width_m": 1416.3,
-      "height_m": 964,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "niksic",
-      "name": "Никшић",
-      "country": "montenegro",
-      "x": 33588.23,
-      "z": 43318.984,
-      "radius_m": 683.9,
-      "width_m": 1367.8,
-      "height_m": 1039.3,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "nis",
-      "name": "Ниш",
-      "country": "serbia",
-      "x": 46230.109,
-      "z": 40325.754,
-      "radius_m": 522.4,
-      "width_m": 1044.7,
-      "height_m": 658.3,
-      "source": "base_map.scs"
-    },
-    {
-      "token": "novi_sad",
-      "name": "Нови Сад",
-      "country": "serbia",
-      "x": 36108.227,
-      "z": 29982.012,
-      "radius_m": 704,
-      "width_m": 1408,
-      "height_m": 907.5,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "pernik",
-      "name": "Перник",
-      "country": "bulgaria",
-      "x": 48398.246,
-      "z": 45212.953,
-      "radius_m": 550,
-      "width_m": 1100,
-      "height_m": 1000,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "pirdop",
-      "name": "Пирдоп",
-      "country": "bulgaria",
-      "x": 55937.863,
-      "z": 42141.102,
-      "radius_m": 500,
-      "width_m": 500,
-      "height_m": 200,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "pleven",
-      "name": "Плевен",
-      "country": "bulgaria",
-      "x": 57594.582,
-      "z": 37437.551,
-      "radius_m": 750,
-      "width_m": 1500,
-      "height_m": 800,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "plovdiv",
-      "name": "Пловдив",
-      "country": "bulgaria",
-      "x": 58234.793,
-      "z": 46149.418,
-      "radius_m": 1250,
-      "width_m": 2500,
-      "height_m": 2400,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "podgorica",
-      "name": "Подгорица",
-      "country": "montenegro",
-      "x": 34326.113,
-      "z": 45508.539,
-      "radius_m": 924.1,
-      "width_m": 1848.2,
-      "height_m": 1830.5,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "pskov",
-      "name": "Псков",
-      "country": "russia",
-      "x": 56968.324,
-      "z": -44022.367,
-      "radius_m": 1100,
-      "width_m": 2200,
-      "height_m": 1600,
-      "source": "base_map.scs"
-    },
-    {
-      "token": "ruse",
-      "name": "Русе",
-      "country": "bulgaria",
-      "x": 61453.996,
-      "z": 35049.758,
-      "radius_m": 500,
-      "width_m": 1000,
-      "height_m": 900,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "petersburg",
-      "name": "Санкт-Петербург",
-      "country": "russia",
-      "x": 60844.633,
-      "z": -56794.68,
-      "radius_m": 500,
-      "width_m": 1000,
-      "height_m": 600,
-      "source": "base_map.scs"
-    },
-    {
-      "token": "sarajevo",
-      "name": "Сарајево",
-      "country": "bosnia",
-      "x": 30802.457,
-      "z": 38326.238,
-      "radius_m": 875.1,
-      "width_m": 1750.1,
-      "height_m": 1594.3,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "skopje",
-      "name": "Скопје",
-      "country": "macedonia",
-      "x": 43657.363,
-      "z": 48210.5,
-      "radius_m": 943.2,
-      "width_m": 1886.4,
-      "height_m": 1730.3,
-      "source": "dlc_balkan_w.scs"
-    },
-    {
-      "token": "sosnovy_bor",
-      "name": "Сосновый Бор",
-      "country": "russia",
-      "x": 54949.145,
-      "z": -54534.492,
-      "radius_m": 500,
-      "width_m": 500,
-      "height_m": 500,
-      "source": "dlc_balt.scs"
-    },
-    {
-      "token": "sofia",
-      "name": "София",
-      "country": "bulgaria",
-      "x": 51154.785,
-      "z": 42470.645,
-      "radius_m": 750,
-      "width_m": 1500,
-      "height_m": 950,
-      "source": "dlc_balkan_e.scs"
-    },
-    {
-      "token": "tuzla",
-      "name": "Тузла",
-      "country": "bosnia",
-      "x": 32062.652,
-      "z": 33967.559,
-      "radius_m": 651.9,
-      "width_m": 1303.8,
-      "height_m": 728.1,
-      "source": "dlc_balkan_w.scs"
     }
   ]
 }

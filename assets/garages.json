@@ -1,0 +1,1477 @@
+{
+  "version": 1,
+  "game": "ets2",
+  "source": "map-data spritelocations",
+  "points": [
+    {
+      "x": -83296.91379695022,
+      "z": 25426.061022650345,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -79154.81491467821,
+      "z": 17721.51136362172,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -78505.85510934073,
+      "z": 21322.54311758553,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -90708.42114461129,
+      "z": 56516.93048606202,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -88053.62708711997,
+      "z": 47274.33891648775,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -79229.03634372915,
+      "z": 64784.08805485103,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -73106.05103601475,
+      "z": 46115.12226038937,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -86613.1745616159,
+      "z": 90366.23206660367,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -44267.91223873808,
+      "z": -69929.96027547501,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -39267.47139388228,
+      "z": -68592.74661888827,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -37896.05835323596,
+      "z": -59188.74210476734,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -57017.51884955935,
+      "z": -23774.57664224871,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -51183.45622050036,
+      "z": -22214.436554003103,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -48283.896474735535,
+      "z": -29417.11778457972,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -45647.494307125526,
+      "z": -40412.8927458294,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -42374.17174674482,
+      "z": -27491.063433169118,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -42438.99311658008,
+      "z": -39553.73262986933,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -39862.4229486078,
+      "z": -39540.56667634906,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -34350.45915535414,
+      "z": -36640.131585091454,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -52543.655102838704,
+      "z": -4545.778751780508,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -49637.18793111203,
+      "z": -4990.148420396876,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -58421.489813899636,
+      "z": -14385.949842451395,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -46389.41910821759,
+      "z": 1845.947691698756,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -38285.85712169898,
+      "z": 2243.8237508359744,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -38510.72972709531,
+      "z": -1773.013778612487,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -46413.004613721365,
+      "z": -8000.1520796651985,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -60559.5787891393,
+      "z": 17130.05170194645,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -48545.92753219889,
+      "z": 13441.705376522006,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -48389.61456355481,
+      "z": 18330.14795286241,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -41889.282079977806,
+      "z": 19935.742961561813,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -44164.95413603204,
+      "z": 8991.191211811783,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -57560.27692548136,
+      "z": 34322.29898219136,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -62116.030240494816,
+      "z": 24041.49188295853,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -59900.87442026145,
+      "z": 29373.075112258713,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -51490.39694355885,
+      "z": 45990.860121813974,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -49569.27005966318,
+      "z": 27721.675413639194,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -68881.7519744283,
+      "z": 62442.2833098808,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -70604.24052680013,
+      "z": 49022.09430724345,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -68533.7487506018,
+      "z": 44598.96356126008,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -59546.288146363935,
+      "z": 59813.82042065454,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -55062.8371913148,
+      "z": 63898.34297688128,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -57118.880943869255,
+      "z": 47715.932461161006,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -54366.44951876649,
+      "z": 55757.7866709131,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -10513.478597210407,
+      "z": -55478.80237152886,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -8734.52650402487,
+      "z": -62988.58023485467,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -16396.810488568204,
+      "z": -31254.248143779623,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -33790.342597733776,
+      "z": 2208.4969097980784,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -33237.177552122965,
+      "z": -3079.7743395403104,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -30276.142663205013,
+      "z": -3905.867162903819,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -35552.668237989215,
+      "z": -14740.754973640305,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -28633.446151497992,
+      "z": -13222.657673339603,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -21907.700067013502,
+      "z": 7066.281787525521,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -20405.615002723564,
+      "z": 4759.218856622145,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -25898.075499757448,
+      "z": -5042.73849719713,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -22045.67702895737,
+      "z": -3397.3837177171345,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -21193.977026831722,
+      "z": -12078.435312139844,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -16901.38067923372,
+      "z": -3244.019480997491,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -35153.39659235317,
+      "z": 20260.77704139499,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -34641.20519598512,
+      "z": 8119.266541412497,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -23002.4888531678,
+      "z": 19741.383673585056,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -27842.382232244017,
+      "z": 9816.396732461222,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -20231.728025717195,
+      "z": 11016.957707730176,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -39852.230717117316,
+      "z": 40896.477185213174,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -35669.79156272456,
+      "z": 29275.442906918353,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -30940.425382890986,
+      "z": 43832.099407640904,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -23548.624649270656,
+      "z": 42511.51756894024,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -5630.543180539396,
+      "z": -74059.03160025527,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 3440.4206622737693,
+      "z": -66766.62493275058,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 5156.757249393055,
+      "z": -56598.783767393084,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -6444.727031452287,
+      "z": -34129.6793786979,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 1153.335278058612,
+      "z": -39619.61852624395,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 2205.54242673113,
+      "z": -44000.687467480035,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -11122.212460012961,
+      "z": -26105.88784612885,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -4594.908862451983,
+      "z": -26004.83878665323,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 435.063161184813,
+      "z": -13144.886459462778,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 954.8928478914659,
+      "z": -18094.333255317702,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -635.0081149685866,
+      "z": -23319.999056153854,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -15343.276233808912,
+      "z": 3286.615172504451,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -13100.59638322561,
+      "z": 821.6199023538024,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -11944.03249532422,
+      "z": -1358.9400895086146,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -9973.407071085905,
+      "z": 7099.422468530809,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -11588.649955529778,
+      "z": 3076.18045308191,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -15099.782470452476,
+      "z": -7351.892192385476,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -13945.848887705717,
+      "z": -11078.023414951816,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -6410.124958307999,
+      "z": -8868.147665311151,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -4303.750482297943,
+      "z": 2478.176530519958,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -1246.4299266154521,
+      "z": 8002.340807935902,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 2395.726103302086,
+      "z": 2225.672776407647,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -4539.971236809237,
+      "z": -4499.6929856778515,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 2419.287696336074,
+      "z": -7167.274403963322,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -12695.292350127234,
+      "z": 27545.515777589153,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -9994.373551157201,
+      "z": 20911.21927866803,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -16550.55633772148,
+      "z": 13605.049148685308,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -12607.5050997722,
+      "z": 18532.595277670494,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -6848.011053238566,
+      "z": 29726.46366272091,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 1696.171708879332,
+      "z": 28037.35777070055,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -5081.4627536493645,
+      "z": 10907.037413150436,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 851.0313083904821,
+      "z": 11507.961165765308,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -17174.285381993883,
+      "z": 46243.611361106996,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -15371.158157238777,
+      "z": 52926.0658615153,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -10026.540785262037,
+      "z": 49603.83219094271,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -2514.3194037950816,
+      "z": 45647.078184108206,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 760.5022672530176,
+      "z": 47457.73164642736,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -9615.151026902538,
+      "z": 38897.96695711347,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -7006.324077399455,
+      "z": 41029.46498553222,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -9272.00000855704,
+      "z": 36321.99641483372,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -12849.606408365893,
+      "z": 78383.06745181845,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -9050.953303520771,
+      "z": 78960.60255623763,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": -10564.166552953353,
+      "z": 70079.56586488588,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 15135.008754282595,
+      "z": -98987.94133488435,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 15712.270353340673,
+      "z": -69368.56596853626,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 13942.787428939455,
+      "z": -59786.705018983295,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 17177.79722160168,
+      "z": -59218.489021790505,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 21014.037875444425,
+      "z": -57402.07851993531,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 8141.145638494338,
+      "z": -35247.22657609372,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 9749.316479029807,
+      "z": -44486.894282765476,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 14245.964935866845,
+      "z": -34999.3130231805,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 18459.809101957075,
+      "z": -31285.969226914654,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 16065.577011298115,
+      "z": -39558.167309295684,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 17043.49721581535,
+      "z": -43422.68688457845,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 20150.1724652729,
+      "z": -40567.38252388652,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 9266.186351584489,
+      "z": -46101.37093850669,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 8033.566205302963,
+      "z": -10255.999773884589,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 10740.705567805104,
+      "z": -11514.841615205318,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 7411.095798113078,
+      "z": -20308.66175645918,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 15123.437520302363,
+      "z": -23770.588638364694,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 3471.0596095838137,
+      "z": 8055.500984330696,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 6825.564090621407,
+      "z": 3172.6815491878833,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 9939.873015313402,
+      "z": 9259.117906120959,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 12050.403652129671,
+      "z": 1823.3320604916116,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 14559.989840644452,
+      "z": -3596.129445119257,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 21590.833544001292,
+      "z": -9762.062559900276,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 23557.368975248395,
+      "z": 9341.165788268314,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 22412.851118869334,
+      "z": 32141.42228452853,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 2948.880183271358,
+      "z": 21738.48703477053,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 9319.932442289613,
+      "z": 27052.16631617882,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 5567.292676593313,
+      "z": 11625.94033780037,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 14343.367059439575,
+      "z": 26926.125714858783,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 21318.310683034826,
+      "z": 24811.865052818368,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 14089.549898589568,
+      "z": 18262.51294975562,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 15766.34185437406,
+      "z": 16031.399956343615,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 17991.9250926246,
+      "z": 20419.813618618624,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 16049.69868715524,
+      "z": 11982.774127892932,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 19181.708052010938,
+      "z": 18257.705366670198,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 21178.080458322693,
+      "z": 14938.387337676579,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 2732.836992188275,
+      "z": 51414.93431333276,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 10070.23527523426,
+      "z": 46843.82956131313,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 7057.41093804804,
+      "z": 36755.07529159022,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 12790.202593326707,
+      "z": 40209.368487879845,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 23756.122628410474,
+      "z": 47930.41550116609,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 23306.235085007935,
+      "z": 32155.371182497634,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 24414.226664489994,
+      "z": 81046.897079648,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 9114.622102841338,
+      "z": 64493.34041181636,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 13187.681968997407,
+      "z": 79626.92658569096,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 23909.087289954216,
+      "z": 68541.34207367455,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 18653.427781974762,
+      "z": 64986.93312274443,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 16560.051727262988,
+      "z": 60010.696615887755,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 25582.90841715798,
+      "z": -107573.11618241172,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 32721.62334160658,
+      "z": -81870.50939144158,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 30128.366182476464,
+      "z": -63418.03596801679,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 23777.911065765307,
+      "z": -56534.923145608154,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 24247.58837806277,
+      "z": -59905.77458662159,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 35920.66633434173,
+      "z": -47560.24690885496,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 38053.18312942526,
+      "z": -53510.735907073766,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 35004.89701032925,
+      "z": -42329.89612068142,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 35191.81712748212,
+      "z": -46878.04223551213,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 28254.001083083815,
+      "z": -18533.555183843684,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 35166.089036664634,
+      "z": -18129.130220345607,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 38281.25002702979,
+      "z": -11162.149677364312,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 34565.213140888234,
+      "z": -22427.914258217752,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 23768.695091002894,
+      "z": 1464.880728290117,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 32806.39544742464,
+      "z": 5136.289020249249,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 27550.493986980233,
+      "z": -5533.214665161497,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 30446.694794575887,
+      "z": -3262.6226831642443,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 38353.88418621445,
+      "z": 8116.701028300715,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 34163.129155438044,
+      "z": -4192.364013066637,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 43618.835662539226,
+      "z": 1414.1048147914553,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 25287.622911809565,
+      "z": 26945.370069298646,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 33955.66005239557,
+      "z": 30394.480897393107,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 32983.55939380791,
+      "z": 23354.21782506603,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 28592.32021318935,
+      "z": 15276.220101162928,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 41324.420798392086,
+      "z": 29711.860047950962,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 41996.78252520539,
+      "z": 21640.214323653803,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 36182.49123225505,
+      "z": 15616.05470676204,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 35138.78633597861,
+      "z": 12085.421384307188,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 40843.10700353658,
+      "z": 12326.884815451092,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 26826.42951403597,
+      "z": 54123.58756347442,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 30492.2812649228,
+      "z": 48678.66335559243,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 34397.02751342382,
+      "z": 39925.570990964334,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 40871.67130847798,
+      "z": 53988.379903192115,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 42633.246141683776,
+      "z": 48718.20396813826,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 36842.84582250398,
+      "z": 35061.21806111571,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 42196.19496994544,
+      "z": 41063.76036129566,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 44762.20743185948,
+      "z": 37082.91754707624,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 26383.872754772296,
+      "z": 77935.5316318084,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 50119.98574797673,
+      "z": 66288.58610116181,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 45684.22965308169,
+      "z": 61436.641266413055,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 49354.534987881,
+      "z": 56219.91135142894,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 41405.76171624573,
+      "z": -79487.96651435172,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 40298.24482304365,
+      "z": -88460.96758657927,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 43195.37734657402,
+      "z": -75708.63490298532,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 48368.5510447907,
+      "z": -72691.34043256563,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 37321.69187273405,
+      "z": -77879.8492033036,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 40766.19546311749,
+      "z": -47332.25728900816,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 43583.56105869185,
+      "z": -55078.81612626588,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 44957.39117493095,
+      "z": -60457.835193292434,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 47011.923726574314,
+      "z": -51829.882116742534,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 50238.89894722959,
+      "z": -52762.263260911146,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 50908.065331347236,
+      "z": -55012.99938089019,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 45949.21139037794,
+      "z": -32658.428331049487,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 41312.30568609758,
+      "z": -47191.58463720856,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 44360.35215072452,
+      "z": -41209.89304228844,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 44757.02381561139,
+      "z": -47218.254948895636,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 48357.36103672992,
+      "z": -38275.31696944693,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 53247.466714658425,
+      "z": -34632.96441146016,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 53666.24485178448,
+      "z": -45519.81712040002,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 50616.81739858192,
+      "z": -48572.38280454185,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 45422.08314140123,
+      "z": -11527.96262568548,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 47295.68491634543,
+      "z": -17503.12462015655,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 50382.88335789112,
+      "z": -19174.643468209208,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 42588.76390043846,
+      "z": -26445.96480913831,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 56277.74682139268,
+      "z": -13138.953183567945,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 51019.6908783942,
+      "z": 18391.850314802185,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 53230.02384636892,
+      "z": 16602.86268667655,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 65900.5108707351,
+      "z": 17325.371934861825,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 56529.20839097395,
+      "z": 12356.637843916289,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 64694.94988560469,
+      "z": 9124.120160238544,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 54456.691944376194,
+      "z": 50191.97487944059,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 59280.059158017866,
+      "z": 51969.022953202155,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 59009.7633362555,
+      "z": 43885.25276534256,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 50876.50627467473,
+      "z": 38957.88884239142,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 56692.75920899424,
+      "z": 34491.24339672929,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 64516.425481531856,
+      "z": 50099.94011039548,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 62279.76907563002,
+      "z": 44910.13375359499,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 62867.61437793012,
+      "z": 32723.238220323266,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 68073.0403702417,
+      "z": 37044.15237329153,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 64778.78592716712,
+      "z": 29266.23880522386,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 71330.25191605053,
+      "z": 41528.944355599306,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 54493.60492647439,
+      "z": 76447.76394895824,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 54521.70214958241,
+      "z": 62178.45090116652,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 60265.4155896399,
+      "z": -60827.28271114582,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 57462.75929372157,
+      "z": -37485.54975417476,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 63818.34121518762,
+      "z": -33950.49132848032,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 74490.72034881401,
+      "z": 45701.40216593615,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    },
+    {
+      "x": 70822.25617699628,
+      "z": 29851.001497778714,
+      "sprite": "garage_large_ico",
+      "prefabUid": ""
+    }
+  ]
+}
